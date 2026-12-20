@@ -1,0 +1,52 @@
+{
+ "city": "Тула",
+ "region": "Тульская область",
+ "started": "2026-12-05T22:31:21",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 758
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 75
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1819
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 1957
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 149
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 173
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T23:54:23",
+ "facts": {
+  "воронка": "Готово: voronka_тула.csv (64 строк)",
+  "мастер": "Мастер-база: 4337 строк (после resklad)",
+  "добор": "добрано сайтов: 9 из 23",
+  "resklad": "применено → voronka_тула.csv",
+  "коммит1": " 4 files changed, 7384 insertions(+), 2748 deletions(-)",
+  "разведка": "Поставщиков к разведке: 25",
+  "llm": "позиций добавлено: 366",
+  "витрина": "позиций: 217339 (клонов отсечено 89596, вне номенклатуры 75900) | ключей: 58253 | поставщиков: 135",
+  "коммит2": " 3 files changed, 170846 insertions(+), 25876 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_тула_20261205_2231.log"
+}

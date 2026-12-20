@@ -1,0 +1,51 @@
+=== БАЗОВАЯ ЛИНИЯ (до браузерного краула) ===
+
+7743343593 | ООО "СТАЛЬ-ГРУПП"
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: http://steel-groupp.ru/production/
+  папка baza/prices/7743343593: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+7721822930 | ООО "ТД СТАЛЬКОНТ"
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://stalkont.ru/catalog/
+  папка baza/prices/7721822930: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+7728497221 | ООО ПК "НАШ ПРОФИЛЬ"
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://ppkprofil.com/katalog/
+  папка baza/prices/7728497221: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+7817096817 | ООО "ПК ЭНЕРГОСЕРВИС"
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://pkeservice.ru/price.html
+  папка baza/prices/7817096817: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+5404159846 | ТПК РА ГРУПП
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://ragroup.ru/pricelist
+  папка baza/prices/5404159846: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+5404457585 | Трубосервис-Сибирь
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://truboservis.com/catalog/
+  папка baza/prices/5404457585: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+5402007189 | Эрго Сталь
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://ergosteel.ru/catalog/
+  папка baza/prices/5402007189: файлов 0 []
+  state-ключей: 0 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+7805455490 | АО "ТМТ"
+  Тип: каталог? | Файлы: (пусто)
+  URL прайса: https://tmtpro.ru/catalog/
+  папка baza/prices/7805455490: файлов 1 ['catalog.html']
+  state-ключей: 1 | prices_items_llm строк: 0 | prices_items: 0 | prices_export: 0
+
+TOTAL llm rows: 0 | state keys: 1 | items: 0 | export: 0

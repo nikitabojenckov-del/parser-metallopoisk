@@ -1,0 +1,52 @@
+{
+ "city": "Красноярск",
+ "region": "Красноярский край",
+ "started": "2026-12-04T13:29:05",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 675
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 25
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2277
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 1
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 53
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 99
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T14:21:25",
+ "facts": {
+  "воронка": "Готово: voronka_красноярск.csv (82 строк)",
+  "мастер": "Мастер-база: 4041 строк (после resklad)",
+  "добор": "добрано сайтов: 20 из 22",
+  "resklad": "применено → voronka_красноярск.csv",
+  "коммит1": " 1 file changed, 69 insertions(+), 52 deletions(-)",
+  "разведка": "Поставщиков к разведке: 53",
+  "llm": "",
+  "витрина": "позиций: 170372 (клонов отсечено 61735, вне номенклатуры 56833) | ключей: 49282 | поставщиков: 109",
+  "коммит2": " 3 files changed, 51427 insertions(+), 24 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_красноярск_20261204_1329.log"
+}

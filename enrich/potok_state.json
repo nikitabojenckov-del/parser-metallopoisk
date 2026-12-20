@@ -1,0 +1,819 @@
+{
+ "current": {
+  "llm": {
+   "job": "llm",
+   "pid": 8444,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1528.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T15:28:52"
+  }
+ },
+ "history": [
+  {
+   "job": "llm",
+   "pid": 4628,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0608.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T06:08:58",
+   "finished": "2026-12-17T06:49:02",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 6664,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0649.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T06:49:02",
+   "finished": "2026-12-17T07:29:05",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11740,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0729.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T07:29:05",
+   "finished": "2026-12-17T08:09:06",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 4644,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0809.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T08:09:06",
+   "finished": "2026-12-17T08:49:08",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 14912,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0849.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T08:49:09",
+   "finished": "2026-12-17T09:29:11",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 2088,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_0929.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T09:29:11",
+   "finished": "2026-12-17T10:08:42",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 12004,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1008.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T10:08:42",
+   "finished": "2026-12-17T10:48:45",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 14744,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1048.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T10:48:45",
+   "finished": "2026-12-17T11:28:47",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 3424,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1128.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T11:28:47",
+   "finished": "2026-12-17T12:08:49",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 3696,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1208.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T12:08:49",
+   "finished": "2026-12-17T12:48:51",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 2820,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1248.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T12:48:51",
+   "finished": "2026-12-17T13:28:52",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11820,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1328.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T13:28:52",
+   "finished": "2026-12-17T14:08:54",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 13468,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1408.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T14:08:54",
+   "finished": "2026-12-17T14:48:56",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "prices",
+   "pid": 2264,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\prices_20261217_1448.log",
+   "note": "обновление цен сетей (Металлоторг, А-групп, СПК) + пересборка",
+   "started": "2026-12-17T14:48:56",
+   "finished": "2026-12-17T15:28:59",
+   "log_tail": [
+    "⚠ хвостовая единица снята с наименования (косметика): 56",
+    "[14:54:24] пересборка export ...",
+    "[14:56:52] позиций: 236920 (клонов отсечено 107097, вне номенклатуры 97227) | ключей: 58784 | поставщиков: 139",
+    "→ C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\price-base\\data.json (27841 КБ)",
+    "[14:57:09] коммит:  3 files changed, 51943 insertions(+), 44593 deletions(-)",
+    "[14:57:09] === update_prices финиш: всё ок ==="
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 5444,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1448.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T14:48:57",
+   "finished": "2026-12-17T15:28:59",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 3496,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1528.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T15:28:59",
+   "finished": "2026-12-17T16:09:01",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11436,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1609.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T16:09:01",
+   "finished": "2026-12-17T16:49:03",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 9480,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1649.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T16:49:03",
+   "finished": "2026-12-17T17:29:04",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 7248,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1729.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T17:29:05",
+   "finished": "2026-12-17T18:09:06",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 7140,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1809.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T18:09:06",
+   "finished": "2026-12-17T18:49:08",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 4108,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1849.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T18:49:08",
+   "finished": "2026-12-17T19:29:11",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 4380,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_1929.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T19:29:11",
+   "finished": "2026-12-17T20:08:43",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 13712,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_2008.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T20:08:43",
+   "finished": "2026-12-17T20:48:47",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 9708,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_2048.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T20:48:47",
+   "finished": "2026-12-17T21:28:49",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 8336,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_2128.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T21:28:49",
+   "finished": "2026-12-17T22:08:51",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 4260,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_2208.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T22:08:51",
+   "finished": "2026-12-17T22:48:53",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 9252,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261217_2248.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-17T22:48:53",
+   "finished": "2026-12-18T00:08:57",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 5164,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0008.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T00:08:57",
+   "finished": "2026-12-18T00:49:00",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 9368,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0049.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T00:49:01",
+   "finished": "2026-12-18T01:29:02",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 5388,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0129.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T01:29:02",
+   "finished": "2026-12-18T02:09:04",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11532,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0209.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T02:09:04",
+   "finished": "2026-12-18T02:49:06",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 14896,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0249.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T02:49:06",
+   "finished": "2026-12-18T03:29:10",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 13572,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0329.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T03:29:10",
+   "finished": "2026-12-18T04:09:11",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 2788,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0409.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T04:09:11",
+   "finished": "2026-12-18T04:48:43",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 9504,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0448.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T04:48:43",
+   "finished": "2026-12-18T05:28:47",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 7672,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0528.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T05:28:47",
+   "finished": "2026-12-18T06:08:48",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 8412,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0608.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T06:08:48",
+   "finished": "2026-12-18T06:48:52",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 12280,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0648.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T06:48:52",
+   "finished": "2026-12-18T07:28:53",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 10804,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0728.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T07:28:53",
+   "finished": "2026-12-18T08:08:55",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 10780,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0808.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T08:08:55",
+   "finished": "2026-12-18T08:48:58",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 4124,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0848.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T08:48:58",
+   "finished": "2026-12-18T09:29:00",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 7788,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_0929.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T09:29:00",
+   "finished": "2026-12-18T10:09:02",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 3692,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1009.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T10:09:02",
+   "finished": "2026-12-18T10:49:04",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 12764,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1049.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T10:49:04",
+   "finished": "2026-12-18T11:29:07",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 2668,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1129.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T11:29:07",
+   "finished": "2026-12-18T12:09:10",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 5808,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1209.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T12:09:10",
+   "finished": "2026-12-18T12:48:42",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11696,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1248.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T12:48:42",
+   "finished": "2026-12-18T13:28:46",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 3756,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1328.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T13:28:46",
+   "finished": "2026-12-18T14:08:48",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 14108,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1408.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T14:08:48",
+   "finished": "2026-12-18T14:48:50",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  },
+  {
+   "job": "llm",
+   "pid": 11084,
+   "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\llm_20261218_1448.log",
+   "note": "LLM-извлечение позиций из скачанных прайсов (непрерывно)",
+   "started": "2026-12-18T14:48:50",
+   "finished": "2026-12-18T15:28:52",
+   "log_tail": [
+    "*** No CODEPAGE record, no encoding_override: will use 'iso-8859-1'",
+    "Металлоторг — покрыт адаптером сети, LLM пропуск",
+    "Феррум-н — покрыт адаптером сети, LLM пропуск",
+    "ГОТОВО",
+    "Файлов обработано: 2, позиций добавлено: 0, компаний без файлов: 1002",
+    "Токены: вход 0  выход 0"
+   ]
+  }
+ ],
+ "base_last": {
+  "мастер": 3096,
+  "позиций": 229374,
+  "ключей": 58226,
+  "поставщиков": 135
+ }
+}

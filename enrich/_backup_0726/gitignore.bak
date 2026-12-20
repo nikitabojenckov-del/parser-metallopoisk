@@ -1,0 +1,55 @@
+# Сессия пользователя — никогда не коммитим
+cookies.json
+cookies.*.json
+
+# Артефакты прогонов
+output/
+*.xlsx
+!tests/fixtures/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Ключи API и кэши обогащения — не коммитим
+enrich/config.json
+enrich/cache/
+enrich/state/
+
+# Дампы ЕГРЮЛ и рабочие файлы проходов
+egrul/*.zip
+egrul/_filter_state/
+egrul/_okved_state/
+egrul/*.log
+
+# Промежуточные выгрузки и дампы воронки (регенерируются) — не коммитим
+enrich/*.csv
+enrich/*.json
+enrich/*.txt
+_to_delete/
+enrich/baza/master_*.csv
+enrich/baza/*_snap.csv
+enrich/voronka_backup_*.py
+
+# прайсы поставщиков (скачанные файлы/страницы — не в гит)
+enrich/baza/prices/
+enrich/baza/prices_manifest.csv
+
+# ������ ������ (���������, � ������� �� �����)
+enrich/_backup_*/

@@ -1,0 +1,46 @@
+{
+ "city": "Омск",
+ "region": "Омская область",
+ "started": "2026-12-04T04:48:56",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1043
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 92
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1875
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 41
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 65
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T05:41:05",
+ "facts": {
+  "воронка": "Готово: voronka_омск.csv (92 строк)",
+  "мастер": "Мастер-база: 3610 строк (после resklad)",
+  "добор": "добрано сайтов: 27 из 32",
+  "resklad": "применено → voronka_омск.csv",
+  "коммит1": " 1 file changed, 71 insertions(+), 44 deletions(-)",
+  "разведка": "Поставщиков к разведке: 43",
+  "витрина": "позиций: 145846 (клонов отсечено 53757, вне номенклатуры 32761) | ключей: 41769 | поставщиков: 76",
+  "коммит2": " 3 files changed, 825 insertions(+), 825 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_омск_20261204_0448.log"
+}

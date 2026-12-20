@@ -1,0 +1,73 @@
+{
+  "url": "https://spb.kontinental.ru/produkciya",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 62,
+    "title": "Каталог нержавеющей продукции в Екатеринбурге — Интернет-магазин Континенталь",
+    "h1": "Каталог нержавеющего проката",
+    "pseudo": {
+      "rows": 0,
+      "cells": 0,
+      "per_row_cells": [],
+      "row_signatures": {},
+      "heads": 0,
+      "head_cells": [],
+      "by_class": {
+        "product_item_container": 0,
+        "table_body": 0,
+        "table_head": 0,
+        "cost": 0
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": []
+    }
+  },
+  "grab_js": {
+    "chars": 1266,
+    "lines": 18,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 4,
+    "unique_names": 2,
+    "sample_names": [
+      "ТРУБА НЕРЖАВЕЮЩАЯ СВАРНАЯ КРУГЛАЯ",
+      "ТРУБА НЕРЖАВЕЮЩАЯ СВАРНАЯ ПРОФИЛЬНАЯ"
+    ]
+  },
+  "slug": "produkciya",
+  "why": "таблиц нет — проверка запасной ветки и меню",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "produkciya.html",
+    "chars": 414876
+  },
+  "grid": {
+    "tables": 0,
+    "rows": 0,
+    "heads": [],
+    "head_n": [],
+    "fields": [],
+    "has_name": false,
+    "unknown_labels": [],
+    "sections": [],
+    "measured_on": "фикстура с диска, без сети"
+  }
+}

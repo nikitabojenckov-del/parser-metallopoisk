@@ -1,0 +1,117 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/list_nerzhaveyushchiy_/rombicheskij/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 164,
+    "title": "Лист стальной с ромбическим рифлением чечевица: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Лист нержавеющий рифление ромб",
+    "pseudo": {
+      "rows": 4,
+      "cells": 20,
+      "per_row_cells": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 4
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 4,
+        "table_body": 4,
+        "table_head": 1,
+        "cost": 4
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 304",
+        "ЧЕЧЕВИЦА 1D",
+        "4,0X1250X2500",
+        "СПБ",
+        "30 510,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1012,
+    "lines": 39,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 6,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 4,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ПОВЕРХНОСТЬ",
+        "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПОВЕРХНОСТЬ",
+      "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Лист нержавеющий рифление ромб"
+    ]
+  },
+  "slug": "list_nerzhaveyushchiy__rombicheskij",
+  "why": "1 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "list_nerzhaveyushchiy__rombicheskij.html",
+    "chars": 526651
+  }
+}

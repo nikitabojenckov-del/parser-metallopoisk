@@ -1,0 +1,46 @@
+{
+ "city": "Челябинск",
+ "region": "Челябинская область",
+ "started": "2026-12-04T00:48:57",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 2310
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 1
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 5744
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 57
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 108
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T03:06:09",
+ "facts": {
+  "воронка": "Готово: voronka_челябинск.csv (179 строк)",
+  "мастер": "Мастер-база: 3594 строк (после resklad)",
+  "добор": "добрано сайтов: 78 из 95",
+  "resklad": "применено → voronka_челябинск.csv",
+  "коммит1": " 1 file changed, 150 insertions(+), 63 deletions(-)",
+  "разведка": "Поставщиков к разведке: 111",
+  "витрина": "позиций: 129996 (клонов отсечено 48728, вне номенклатуры 27710) | ключей: 37474 | поставщиков: 53",
+  "коммит2": " 3 files changed, 4883 insertions(+), 4883 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_челябинск_20261204_0048.log"
+}

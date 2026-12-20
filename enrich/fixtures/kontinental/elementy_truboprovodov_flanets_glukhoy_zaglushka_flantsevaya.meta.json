@@ -1,0 +1,113 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/flanets_glukhoy_zaglushka_flantsevaya/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 54,
+    "title": "Стальная фланцевая заглушка (глухой фланец): купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Фланец глухой / Заглушка фланцевая",
+    "pseudo": {
+      "rows": 8,
+      "cells": 24,
+      "per_row_cells": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 8
+      },
+      "heads": 1,
+      "head_cells": [
+        4
+      ],
+      "by_class": {
+        "product_item_container": 8,
+        "table_body": 8,
+        "table_head": 1,
+        "cost": 8
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ЗАГЛУШКА 40-16-В-1 12Х18Н10Т ГОСТ 34785-",
+        "ЕКБ",
+        "3 300,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1011,
+    "lines": 14,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 10,
+    "unique_names": 6,
+    "sample_names": [
+      "ЗАГЛУШКА 25-16-В-1 12Х18Н10Т ГОСТ",
+      "ЗАГЛУШКА 32-16-В-1 12Х18Н10Т ГОСТ",
+      "ЗАГЛУШКА 40-16-В-1 12Х18Н10Т ГОСТ",
+      "ЗАГЛУШКА 50-16-В-1 12Х18Н10Т ГОСТ",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 8,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      4
+    ],
+    "fields": [
+      [
+        "name",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Фланец глухой / Заглушка фланцевая"
+    ]
+  },
+  "slug": "elementy_truboprovodov_flanets_glukhoy_zaglushka_flantsevaya",
+  "why": "8 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_flanets_glukhoy_zaglushka_flantsevaya.html",
+    "chars": 475973
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/trubnyy_prokat/truba_nerzhaveyushchaya_svarnaya/truba_nerzhaveyushchaya_svarnaya_kruglaya/316_316l/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 73,
+    "title": "Труба нержавеющая сварная круглая 316/316L: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Труба нержавеющая сварная круглая 316/316L",
+    "pseudo": {
+      "rows": 12,
+      "cells": 72,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 12
+      },
+      "heads": 0,
+      "head_cells": [],
+      "by_class": {
+        "product_item_container": 12,
+        "table_body": 12,
+        "table_head": 1,
+        "cost": 12
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 316/316L",
+        "35",
+        "1,5",
+        "МАТОВАЯ",
+        "ЕКБ",
+        "4 699,21 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1016,
+    "lines": 18,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 14,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 12,
+    "heads": [
+      []
+    ],
+    "head_n": [
+      0
+    ],
+    "fields": [
+      []
+    ],
+    "has_name": false,
+    "unknown_labels": [],
+    "sections": [
+      "Труба нержавеющая сварная круглая 316/316L"
+    ]
+  },
+  "slug": "truba_nerzhaveyushchaya_svarnaya_kruglaya_316_316l",
+  "why": "22 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "truba_nerzhaveyushchaya_svarnaya_kruglaya_316_316l.html",
+    "chars": 564033
+  }
+}

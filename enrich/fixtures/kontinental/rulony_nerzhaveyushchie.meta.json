@@ -1,0 +1,146 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/rulony_nerzhaveyushchie/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 110,
+    "title": "Рулоны нержавеющей стали AISI: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Рулоны нержавеющие",
+    "pseudo": {
+      "rows": 30,
+      "cells": 180,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 30
+      },
+      "heads": 1,
+      "head_cells": [
+        8
+      ],
+      "by_class": {
+        "product_item_container": 30,
+        "table_body": 30,
+        "table_head": 1,
+        "cost": 30
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 304",
+        "0,5",
+        "1000",
+        "-",
+        "СПБ",
+        "1 123 786,70 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1718,
+    "lines": 36,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 32,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "slug": "rulony_nerzhaveyushchie",
+  "why": "29 строк рулонов названы «Круг нержавеющий»",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "rulony_nerzhaveyushchie.html",
+    "chars": 762614
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 30,
+    "heads": [
+      [
+        "Марка стали",
+        "Толщина листа",
+        "Ширина лист/штрипс/рулон",
+        "Поверхность",
+        "Регион",
+        "Кол-во / шт",
+        "Тонны",
+        "Стоимость"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        "size",
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "Кол-во / шт",
+      "Поверхность",
+      "Тонны"
+    ],
+    "sections": [
+      "Рулоны нержавеющие"
+    ],
+    "measured_on": "фикстура с диска, без сети"
+  }
+}

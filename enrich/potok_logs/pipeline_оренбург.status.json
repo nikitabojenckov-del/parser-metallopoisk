@@ -1,0 +1,52 @@
+{
+ "city": "Оренбург",
+ "region": "Оренбургская область",
+ "started": "2026-12-06T00:05:04",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 716
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 48
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2173
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 1167
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 96
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 121
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-06T01:17:21",
+ "facts": {
+  "воронка": "Готово: voronka_оренбург.csv (67 строк)",
+  "мастер": "Мастер-база: 4353 строк (после resklad)",
+  "добор": "добрано сайтов: 19 из 22",
+  "resklad": "применено → voronka_оренбург.csv",
+  "коммит1": " 1 file changed, 52 insertions(+), 36 deletions(-)",
+  "разведка": "Поставщиков к разведке: 40",
+  "llm": "позиций добавлено: 0",
+  "витрина": "позиций: 217339 (клонов отсечено 89596, вне номенклатуры 75900) | ключей: 58253 | поставщиков: 135",
+  "коммит2": " 2 files changed, 50878 insertions(+), 50878 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_оренбург_20261206_0005.log"
+}

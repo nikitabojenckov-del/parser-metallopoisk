@@ -1,0 +1,52 @@
+{
+ "city": "Ярославль",
+ "region": "Ярославская область",
+ "started": "2026-12-05T01:29:10",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 786
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 49
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2301
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 3986
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 269
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 290
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T03:37:39",
+ "facts": {
+  "воронка": "Готово: voronka_ярославль.csv (60 строк)",
+  "мастер": "Мастер-база: 4267 строк (после resklad)",
+  "добор": "добрано сайтов: 19 из 21",
+  "resklad": "применено → voronka_ярославль.csv",
+  "коммит1": " 1 file changed, 54 insertions(+), 34 deletions(-)",
+  "разведка": "Поставщиков к разведке: 38",
+  "llm": "позиций добавлено: 6449",
+  "витрина": "позиций: 191191 (клонов отсечено 77657, вне номенклатуры 65007) | ключей: 52180 | поставщиков: 129",
+  "коммит2": " 3 files changed, 58422 insertions(+), 8447 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_ярославль_20261205_0129.log"
+}

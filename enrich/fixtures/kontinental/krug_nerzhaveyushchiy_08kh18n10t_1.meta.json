@@ -1,0 +1,130 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/krug_nerzhaveyushchiy/08kh18n10t_1/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 60,
+    "title": "Круг 08х18н10т ГОСТ: купить с доставкой по цене производителя в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Круг нержавеющий 08Х18Н10Т",
+    "pseudo": {
+      "rows": 10,
+      "cells": 60,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 10
+      },
+      "heads": 1,
+      "head_cells": [
+        8
+      ],
+      "by_class": {
+        "product_item_container": 10,
+        "table_body": 10,
+        "table_head": 1,
+        "cost": 10
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "08Х18Н10Т",
+        "85",
+        "-",
+        "-",
+        "СПБ",
+        "935,70 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 812,
+    "lines": 16,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 12,
+    "unique_names": 8,
+    "sample_names": [
+      "08Х18Н10Т",
+      "08Х18Н10Т 36 - - ЕКБ",
+      "08Х18Н10Т 36 - - МСК",
+      "08Х18Н10Т 36 - - ТЮМЕНЬ",
+      "08Х18Н10Т 45 - - ИЖЕВСК",
+      "08Х18Н10Т 85 - - СПБ",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 10,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ДИАМЕТР КРУГА",
+        "СТРАНА ПРОИЗВОДИТЕЛЬ",
+        "ГОСТ",
+        "РЕГИОН",
+        "КОЛ-ВО / П.М.",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        "country",
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "ГОСТ",
+      "КОЛ-ВО / П.М.",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Круг нержавеющий 08Х18Н10Т"
+    ]
+  },
+  "slug": "krug_nerzhaveyushchiy_08kh18n10t_1",
+  "why": "8 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "krug_nerzhaveyushchiy_08kh18n10t_1.html",
+    "chars": 530111
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/trubnyy_prokat/truba_nerzhaveyushchaya_svarnaya/truba_nerzhaveyushchaya_svarnaya_profilnaya/430_1/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 92,
+    "title": "Нержавеющая стальная труба AISI 430: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "430 Профильная",
+    "pseudo": {
+      "rows": 32,
+      "cells": 192,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 32
+      },
+      "heads": 0,
+      "head_cells": [],
+      "by_class": {
+        "product_item_container": 32,
+        "table_body": 32,
+        "table_head": 1,
+        "cost": 32
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 430",
+        "40Х20",
+        "1,0",
+        "ШЛИФОВАННАЯ",
+        "МСК",
+        "1 317,73 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 2059,
+    "lines": 38,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 34,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 32,
+    "heads": [
+      []
+    ],
+    "head_n": [
+      0
+    ],
+    "fields": [
+      []
+    ],
+    "has_name": false,
+    "unknown_labels": [],
+    "sections": [
+      "430 Профильная"
+    ]
+  },
+  "slug": "truba_nerzhaveyushchaya_svarnaya_profilnaya_430_1",
+  "why": "2 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "truba_nerzhaveyushchaya_svarnaya_profilnaya_430_1.html",
+    "chars": 783290
+  }
+}

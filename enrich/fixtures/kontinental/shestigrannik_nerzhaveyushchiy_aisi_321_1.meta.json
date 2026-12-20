@@ -1,0 +1,157 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/shestigrannik_nerzhaveyushchiy/aisi_321_1/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 104,
+    "title": "Шестигранник нержавеющий AISI 321: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Шестигранник нержавеющий AISI 321",
+    "pseudo": {
+      "rows": 42,
+      "cells": 252,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 42
+      },
+      "heads": 1,
+      "head_cells": [
+        8
+      ],
+      "by_class": {
+        "product_item_container": 42,
+        "table_body": 42,
+        "table_head": 1,
+        "cost": 42
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 321",
+        "10",
+        "-",
+        "-",
+        "МСК",
+        "367,50 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1841,
+    "lines": 48,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 44,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 42,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ДИАМЕТР",
+        "ГОСТ",
+        "СТРАНА",
+        "РЕГИОН",
+        "КОЛ-ВО / П.М.",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        null,
+        "country",
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "ГОСТ",
+      "КОЛ-ВО / П.М.",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Шестигранник нержавеющий AISI 321"
+    ]
+  },
+  "slug": "shestigrannik_nerzhaveyushchiy_aisi_321_1",
+  "why": "10 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "shestigrannik_nerzhaveyushchiy_aisi_321_1.html",
+    "chars": 881371
+  }
+}

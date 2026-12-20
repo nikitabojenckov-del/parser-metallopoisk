@@ -1,0 +1,204 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/krug_nerzhaveyushchiy/30kh13/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 160,
+    "title": "Круг нержавеющий (пруток) 30Х13: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Круг нержавеющий 30Х13",
+    "pseudo": {
+      "rows": 54,
+      "cells": 324,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 54
+      },
+      "heads": 21,
+      "head_cells": [
+        8,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "by_class": {
+        "product_item_container": 74,
+        "table_body": 74,
+        "table_head": 1,
+        "cost": 74
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "30Х13",
+        "16",
+        "РОССИЯ",
+        "ГОСТ 2590-06",
+        "СПБ",
+        "513,60 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 3741,
+    "lines": 80,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 51,
+    "unique_names": 18,
+    "sample_names": [
+      "30Х13 10 РОССИЯ ГОСТ",
+      "30Х13 12 РОССИЯ ГОСТ",
+      "30Х13 14 РОССИЯ ГОСТ",
+      "30Х13 16 РОССИЯ ГОСТ",
+      "30Х13 20 РОССИЯ ГОСТ",
+      "30Х13 22 РОССИЯ ГОСТ",
+      "30Х13 25 РОССИЯ ГОСТ",
+      "30Х13 26 РОССИЯ ГОСТ",
+      "30Х13 28 РОССИЯ ГОСТ",
+      "30Х13 32 РОССИЯ ГОСТ",
+      "30Х13 35 РОССИЯ ГОСТ",
+      "30Х13 40 РОССИЯ ГОСТ",
+      "30Х13 45 РОССИЯ ГОСТ",
+      "30Х13 60 РОССИЯ ГОСТ",
+      "30Х13 75 РОССИЯ ГОСТ",
+      "30Х13 90 РОССИЯ ГОСТ",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 55,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ДИАМЕТР КРУГА",
+        "СТРАНА ПРОИЗВОДИТЕЛЬ",
+        "ГОСТ",
+        "РЕГИОН",
+        "КОЛ-ВО / П.М.",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        "country",
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "ГОСТ",
+      "КОЛ-ВО / П.М.",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Круг нержавеющий 30Х13"
+    ]
+  },
+  "slug": "krug_nerzhaveyushchiy_30kh13",
+  "why": "7 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "krug_nerzhaveyushchiy_30kh13.html",
+    "chars": 1242019
+  }
+}

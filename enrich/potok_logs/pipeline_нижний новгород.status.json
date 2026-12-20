@@ -1,0 +1,52 @@
+{
+ "city": "Нижний Новгород",
+ "region": "Нижегородская область",
+ "started": "2026-12-03T21:21:44",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1167
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 22
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2840
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 1
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 38
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 46
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-03T22:30:26",
+ "facts": {
+  "воронка": "Готово: voronka_нижний новгород.csv (109 строк)",
+  "мастер": "Мастер-база: 3468 строк (после resklad)",
+  "добор": "добрано сайтов: 39 из 43",
+  "resklad": "применено → voronka_нижний новгород.csv",
+  "коммит1": " 1 file changed, 94 insertions(+), 62 deletions(-)",
+  "разведка": "Поставщиков к разведке: 63",
+  "llm": "",
+  "витрина": "позиций: 96333 (клонов отсечено 40961, вне номенклатуры 13837) | ключей: 21622 | поставщиков: 35",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_нижний новгород_20261203_2121.log"
+}

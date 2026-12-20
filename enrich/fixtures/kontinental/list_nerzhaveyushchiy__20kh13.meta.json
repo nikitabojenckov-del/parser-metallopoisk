@@ -1,0 +1,118 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/list_nerzhaveyushchiy_/20kh13/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 70,
+    "title": "Лист нержавеющей стали 20Х13: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Лист нержавеющий 20Х13",
+    "pseudo": {
+      "rows": 6,
+      "cells": 30,
+      "per_row_cells": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 6
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 6,
+        "table_body": 6,
+        "table_head": 1,
+        "cost": 6
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "20Х13",
+        "1500Х 5500-6000 ГОСТ 7350-77, ГОСТ 19903",
+        "5,0X1500X6000",
+        "ЕКБ",
+        "148 557,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1098,
+    "lines": 12,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 2,
+    "unique_names": 2,
+    "sample_names": [
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 6,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ПОВЕРХНОСТЬ",
+        "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПОВЕРХНОСТЬ",
+      "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Лист нержавеющий 20Х13"
+    ]
+  },
+  "slug": "list_nerzhaveyushchiy__20kh13",
+  "why": "8 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "list_nerzhaveyushchiy__20kh13.html",
+    "chars": 503166
+  }
+}

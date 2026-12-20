@@ -1,0 +1,132 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/list_nerzhaveyushchiy_/aisi_310s/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 84,
+    "title": "Лист нержавеющий AISI 310S: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Лист нержавеющий AISI 310S",
+    "pseudo": {
+      "rows": 19,
+      "cells": 95,
+      "per_row_cells": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 19
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 19,
+        "table_body": 19,
+        "table_head": 1,
+        "cost": 19
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 310S",
+        "№1",
+        "5,0X1500X6000",
+        "МСК",
+        "233 352,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1355,
+    "lines": 25,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 21,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 19,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ПОВЕРХНОСТЬ",
+        "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПОВЕРХНОСТЬ",
+      "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Лист нержавеющий AISI 310S"
+    ]
+  },
+  "slug": "list_nerzhaveyushchiy__aisi_310s",
+  "why": "8 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "list_nerzhaveyushchiy__aisi_310s.html",
+    "chars": 636121
+  }
+}

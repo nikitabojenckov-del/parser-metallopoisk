@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Роадмап проектов</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f6f7f9;
+  color: #1a1d21;
+  line-height: 1.5;
+  padding: 20px;
+}
+.wrap { max-width: 1100px; margin: 0 auto; }
+header.top { margin-bottom: 20px; }
+h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+.subtitle { color: #6b7280; font-size: 14px; margin-top: 4px; }
+
+.stats { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 24px; }
+.stat {
+  background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+  padding: 12px 16px; flex: 1; min-width: 140px;
+}
+.stat .num { font-size: 22px; font-weight: 700; }
+.stat .lbl { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.projects { display: flex; flex-direction: column; gap: 18px; }
+.card {
+  background: #fff; border: 1px solid #e5e7eb; border-radius: 16px;
+  padding: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.card.bet { border-color: #f59e0b; box-shadow: 0 0 0 1px #f59e0b33, 0 4px 12px rgba(245,158,11,0.1); }
+
+.card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.card-title { font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.bet-flag { font-size: 11px; font-weight: 700; color: #b45309; background: #fef3c7; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.03em; }
+.badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.st-active { background: #dbeafe; color: #1d4ed8; }
+.st-idea { background: #f3e8ff; color: #7e22ce; }
+.st-pause { background: #f3f4f6; color: #6b7280; }
+.st-done { background: #dcfce7; color: #15803d; }
+.st-plan { background: #eef2f7; color: #475569; }
+.pr-high { background: #fee2e2; color: #b91c1c; }
+.pr-mid { background: #fef9c3; color: #a16207; }
+.pr-low { background: #f1f5f9; color: #475569; }
+
+.desc { color: #4b5563; font-size: 14px; margin: 10px 0 14px; }
+
+.progress-row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.bar { flex: 1; height: 8px; background: #eef0f3; border-radius: 999px; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: #22c55e; border-radius: 999px; transition: width 0.3s; }
+.progress-txt { font-size: 12px; color: #6b7280; font-variant-numeric: tabular-nums; min-width: 78px; text-align: right; }
+
+.tasks { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+.task {
+  display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px;
+  border-radius: 10px; cursor: pointer; transition: background 0.15s;
+}
+.task:hover { background: #f9fafb; }
+.task input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; accent-color: #22c55e; flex-shrink: 0; }
+.task .t-body { flex: 1; }
+.task .t-name { font-size: 14px; }
+.task.done .t-name { text-decoration: line-through; color: #9ca3af; }
+.task .t-meta { display: flex; gap: 8px; margin-top: 2px; flex-wrap: wrap; }
+.tag { font-size: 11px; padding: 1px 8px; border-radius: 999px; font-weight: 600; }
+.tag.doing { background: #dbeafe; color: #1d4ed8; }
+.tag.next { background: #f3f4f6; color: #6b7280; }
+.tag.date { background: #fff7ed; color: #c2410c; }
+
+.materials { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #e5e7eb; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.materials .mlabel { width: 100%; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: #9ca3af; margin-bottom: 2px; }
+.mat-link { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: #1d4ed8; background: #f1f5ff; border: 1px solid #dbe4ff; padding: 5px 10px; border-radius: 8px; text-decoration: none; }
+.mat-link:hover { background: #e5edff; }
+
+footer.note { margin-top: 26px; padding: 14px 16px; background: #eef2ff; border: 1px solid #e0e7ff; border-radius: 12px; font-size: 13px; color: #4338ca; }
+footer.note b { color: #3730a3; }
+.updated { text-align: right; font-size: 11px; color: #9ca3af; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Роадмап проектов</h1>
+    <div class="subtitle">Живой холст и база проектов. Отмечай задачи галочками, прыгай в файлы из блока «Материалы». Правки — через чат, держим всегда свежим.</div>
+  </header>
+
+  <div class="stats" id="stats"></div>
+  <div class="projects" id="projects"></div>
+
+  <footer class="note">
+    <b>Как редактировать:</b> напиши в чат — «добавь задачу … в проект CRM», «отметь … выполненной», «поставь дедлайн 1 сентября», «смени статус ферм на В работе», «добавь новый проект …». Галочки можно ставить и вручную прямо здесь. Ссылки на файлы открываются из папки проекта, Google-таблица — по ссылке.
+  </footer>
+  <div class="updated" id="updated"></div>
+</div>
+
+<script>
+// ==== ДАННЫЕ РОАДМАПА (источник правды; правится через чат) ====
+var DATA = {
+  updated: "2026-07-25",
+  projects: [
+    {
+      id: "crm-metal",
+      title: "Складской учёт металлопроката (CRM)",
+      bet: true,
+      status: "active",
+      priority: "high",
+      desc: "Веб-система склада + заказов для металлообработки (NestJS + PostgreSQL + Prisma; React + Vite). Главная ставка. Большие планы: конвертация по размерам, ИИ-агенты (расчёт заявок, сбор клиентов/поставщиков), 1С, чат-интерфейс.",
+      tasks: [
+        { id: "crm-infra",       name: "Инфраструктура: монорепо, Docker, CI, схема БД, миграции", state: "done" },
+        { id: "crm-auth",        name: "Аутентификация + роли (Начальник / Кладовщик / Цех), CASL", state: "done" },
+        { id: "crm-refs",        name: "Справочники: клиенты, поставщики, марки, сортамент, ед. изм., услуги, цеха", state: "done" },
+        { id: "crm-metalloteka", name: "Металлотека: каталог сплавов (химсостав, свойства, аналоги, ГОСТ)", state: "done" },
+        { id: "crm-mass",        name: "Расчёт массы: формулы по профилям + таблицы масс, юнит-тесты", state: "done" },
+        { id: "crm-income",      name: "Склад/приход: партии, фото, импорт накладной (Excel) и УПД", state: "done" },
+        { id: "crm-consume",     name: "Расход: списание, размеры реза для листа, журналы прихода/расхода", state: "done" },
+        { id: "crm-orders",      name: "Заказы/сделки: позиции, операции, дедлайны, списание со склада", state: "done" },
+        { id: "crm-dashboard",   name: "Дашборд + мобильная адаптация", state: "done" },
+        { id: "crm-conversion",  name: "Списание листа по размерам (любой режим) + остаток/откат — проверено вживую", state: "done" },
+        { id: "crm-offcut",      name: "Гибридная карта обрези (BatchOffcut): запись + списание из обрези + откат — проверено", state: "done" },
+        { id: "crm-qa-wh",       name: "Отладка склада: приход/расход/сделки по всем сортаментам, массы — протестировано (+ фикс бага нумерации партий)", state: "done" },
+        { id: "crm-reconcile",   name: "Бухгалтерия: «закрыть партию остатком» (приход = Σ выдач) + нестандартные круглые трубы по размерам — проверено", state: "done" },
+        { id: "crm-cad",         name: "CAD-расчёт: страница «Расчёт по чертежу» (браузер, occt-import-js). STEP → спецификация + масса всех деталей + свод по профилю + XLSX — РАБОТАЕТ, проверено на «раме НК» (146 деталей, 249 кг; каждый инстанс считается верно). Внешнюю сверку (Inventor/FreeCAD, облачные вьюеры) решили НЕ делать: онлайн-вьюеры на том же движке occt → те же цифры, IP не светим; при нужде точная масса берётся из STEP через «validation properties» при экспорте. DXF-раскрой (2D): прототип dxf_bom.py готов и выверен — габариты, отверстия (число+Ø), длина реза (метры), гибы (по слою), масса (площадь×толщина); дуги/скругления читаются верно. Прайс + смета (спеки №2/№3) реализованы: чертёж → работы × прайс → стоимость с НДС. Спека №4 (DXF-режим в браузере) — РЕАЛИЗОВАНА и проверена: чертёж→смета замкнута (STEP→масса, DXF→рез/отверстия/гибы/масса → прайс+НДС). Осталось: реальный DXF пользователя для финальной сверки, кнопка «добавить в заказ» (механику подберём по ходу)", state: "doing" },
+        { id: "crm-suppliers",   name: "База поставщиков — ВОРОНКА-КОНВЕЙЕР (одна команда на город): 2ГИС + реестр ЕГРЮЛ-дамп (15 377 скелет, ОКВЭД-профили 478k) + финданные ФНС (2.05 млн орг: выручка+штат) + каталоги (e-metall 739 продавцов, 23met ~100 фирм) → DaData-актуализация → ЕДИНЫЙ вердикт: поставщик/кандидат/перекуп(сохраняем)/обработка/не то. Финслой активен (штат>5→склад, оборотка<50млн→перекуп, выручка≥1млрд→поставщик). Самообучение 4 уровня: метки города → глобальные витрины → чёрный список директоров (ловит клоны) → финсигналы. Правила зафиксированы в rules.md (ТЗ), сторожит test_rules.py (18/18 зелёных). Мастер-база СЛИВАЕТСЯ без дублей (705 строк, сети склеены). НОВОСИБИРСК ЗАКРЫТ: 71 поставщик / 117 кандидатов / 75 перекупов / 314 архив из 1572. ИРКУТСК размечен (25 живых). Отчёт — build_report.py (Excel одной командой). Далее: раскатка городов конвейером. ПАЙПЛАЙН СОБРАН И ЗАФИКСИРОВАН: добор сайтов (SearXNG Яндекс+DDG, self-learning --loop), дедуп агрегаторов по ИНН, чистка дубль-сайтов (known_sites), §8г (монтаж→клиент) + §8е (склад→поставщик), гард общего домена, двойной вердикт, сид сайтов (переиспользование добора), pipeline.md. СПБ ЗАКРЫТ полным прогоном: 239 поставщиков / 173 кандидата / 397 перекупов / 132 реестр; мастер-база 1435 (+809 от СПб). Чистота не идеальная — дорабатываем ручными overrides по ходу", state: "doing" },
+        { id: "crm-scraper",     name: "Ежедневный сбор базы поставщиков: умный обход (авто-стоп страницы при затухании новых поставщиков, учёт уже известных из мастер-базы, ротация разделов/гео по дням, метрики уник./новых) — реализовано и протестировано (49 тестов + смоук). Всего в базе сайта ~5376 поставщиков. БАЗА ПОШЛА: накоплено ~427 поставщиков (99% с телефоном и e-mail), филиалы группируются по полю «Компания» (Металлоторг 38 точек и т.п.). Для ускорения охвата добавлены рычаги: нишевые разделы (цветмет/спецпрокат — анод, катод, чушка, лигатура, ферросплавы, поковка и др.), пробы по редким маркам (нержа 12Х18Н10Т, медь/латунь/бронза/алюминий/титан), гео-ротация по макро-регионам (7-дневный цикл, 1 общероссийский + 6 региональных дней). Осталось: прогнать расширенный конфиг, отсеять нерабочие марки-пробы, поставить ежедневное расписание", state: "doing" },
+        { id: "crm-dobor-sites", name: "Добор родных сайтов через SearXNG (Яндекс+DuckDuckGo, локально): для поставщиков/кандидатов/перекупов/реестровых без сайта ищем родной домен, отсекаем агрегаторы (по домену, по пути URL и авто-правилу «общий домен ≥2 разных фирм → агрегатор/ошибка»), найденный сайт идёт в классификатор §8г. Встроено в воронку двойным вердиктом (предварительный → добор → анализ сайта → финальный). СПб: из 960 компаний без сайта добрано 789 чистых (523 высокая / 266 средняя, 171 реально без сайта). Режим --loop: самообучение — выявленные агрегаторы копятся в постоянный список (baza/aggregators_learned.txt), проходы повторяются, пока приносят новые сайты, и упираются на реально бессайтовых. Дедуп «разных компаний» — по ИНН (одна фирма под разными именами не считается за агрегатор), порог 3. На новых городах подхватывается автоматически", state: "doing" },
+        { id: "crm-site-classifier", name: "Сайт-классификатор §8г вживую: по 789 добор'ным сайтам СПб анализ контента (монтаж/стройка/изготовление vs склад/прайс). Уводит монтажников/фабрикаторов из «поставщиков» в клиенты. Иммунитет: торговец со складом+сортаментом≥3, сеть, e-metall, имя-поставщик. Гард общего домена: сетевой сайт на ≥3 разных ИНН (mc.ru=Металлсервис на 79 фирмах) сигналом не считается. СПб: 58 контор уведено в клиенты. §8е — симметрия: свой склад-сайт (не общий) со складом+сортаментом≥3 → повышаем перекупа/кандидата в поставщика (вытаскивает нишевиков-складовиков типа Фольброка). Чистка дубль-сайтов (этап 6b): домен на ≥3 разных ИНН убирается у всех кроме владельца из known_sites.csv (mc.ru=Металлсервис на 79 фирм). Скрипт dogon_sites.py — догоняющий §8г/§8е без пересбора города. Сид сайтов (baza/sites_seed.csv по ИНН, build_sites_seed.py) — полный прогон подхватывает уже добранные сайты и не ищет заново, поэтому финальный прогон воронки быстрый и пересчитывает ВСЕ вердикты оба направления (не то↔поставщик)", state: "doing" },
+        { id: "crm-supplier-import", name: "Интеграция базы поставщиков в CRM: импорт из мастер-базы воронки по ИНН (Иркутск + СПб первыми), фильтрация по городам, прайс-листы поставщиков заложены в модель сразу (ссылка на сайте / прикреплённый файл / распарсенные позиции). Холодные лиды и рабочие поставщики в одной таблице через флаг isLead. Спека готова — crm-spec-supplier-base.md, отдана на реализацию. ФАЗА 1 РЕАЛИЗОВАНА И ПРОВЕРЕНА В БРАУЗЕРЕ: импортировано 252 (СПб 227 + Иркутск/агломерация), фильтр по городам, пагинация 50/стр, кнопки «сайт» ведут на внешние домены. Импорт идемпотентный (upsert по ИНН) + безопасный prune: лид, переклассифицированный из «поставщик» (перекуп/не то), удаляется из CRM при re-import, если у него нет операционных связей (партии/оплаты/документы/прайс). Анэп (ИНН 7814791530) переразмечен в перекуп (региональный субдомен сети anepmetall) — override в парсере + мастер поправлен", state: "doing" },
+        { id: "crm-prices",     name: "ПРАЙСЫ ПОСТАВЩИКОВ → единый индекс позиций (цель: в CRM ищем позицию → видим, у каких поставщиков в нужном городе она есть и почём; быстрый расчёт заявок). Три слоя: локальная база цен (скорость) + плановое обновление (свежесть) + живой добор браузером по конкретной позиции (точность). СДЕЛАНО: (1) price_discovery.py — разведка прайсов fetch'ем по мастер-базе, манифест prices_manifest.csv, скачивание файлов в baza/prices/&lt;ИНН&gt;/ (фильтр NOTPRICE отсекает политику/оферту/сертификаты); (2) catalog_collect.py — Playwright (headless, локально, наш IP) для JS-каталогов, где ссылки дорисовывает скрипт; качает через контекст браузера (общие куки/регион); (3) parse_prices.py — pdf/xls/xlsx → позиции, точечный разбор Металлсервиса (две таблицы в ряд, разворот диаметров пачкой), 5488 позиций; (4) mc_catalog.py — эталонный краулер каталога Металлсервиса: регион зашит в URL (/region/speterburg/), BFS по подкатегориям, цены берём только из ячеек ПОСЛЕ колонки региона (иначе длина 6000/11700 уезжает в цену) → 5353 чистых позиции по СПб, включая 640 нержавейки, которых в XLS-файлах нет вовсе; (5) general_catalog.py — общий краулер на произвольные сайты (точки входа + типовые пути + рекурсивный добор подкатегорий по CAT_PATH). ВЫВОД ПО ИЗВЛЕЧЕНИЮ: regex на произвольных сайтах не работает — путает марку (AISI 304), условный проход (ФЛАНЕЦ 100) и длину с ценой. Решение — LLM-извлечение по схеме {name,mark,size,country,city,price,unit} с валидацией «цена реально есть в тексте страницы». Локальный Ollama (qwen2.5:7b, RTX 3060 Ti) качество даёт (наименование 524/524), но медленный и рвёт JSON. Облачные Gemini/OpenAI из РФ недоступны. ВЫБРАН DeepSeek (deepseek-chat, ~$0.28/$0.42 за 1М токенов). В general_catalog.py добавлен режим --api: любой OpenAI-совместимый эндпоинт, ключ ТОЛЬКО из переменной окружения (DEEPSEEK_API_KEY либо LLM_API_KEY+LLM_BASE_URL), куски по 5000 симв. по 4 параллельно, ретраи 429/5xx, смета по токенам в конце прогона. Ollama остался под --llm как запасной. ЖДЁТ: API-ключ (оплата из РФ — рублёвый посредник-прокси либо пополнение баланса через посредника; Нихао Чайна не подходит — это офлайн-QR в Китае, в чекаут не встаёт). ДАЛЬШЕ ПО КЛИКУ: прогон Континенталя на проверку качества → общий прогон по всем поставщикам → импортер прайсов в CRM (SupplierPriceList/SupplierPriceItem уже в схеме) → поиск по позиции с фильтром по городу. СТОРОНА CRM РЕАЛИЗОВАНА (спека crm-spec-price-search.md, ветка feat/price-search): контракт выгрузки зафиксирован в reference/parser/prices-csv-columns.md (один файл prices_export.csv, матчинг строго по ИНН); схема дополнена nameNorm/city/currency/sourceUrl/collectedAt/rawMark + pg_trgm и GIN-индекс под поиск подстрокой; команда db:import-prices (--dry-run/--file) идемпотентна — прежние активные листы source=site гасятся, история остаётся; GET /suppliers/prices/search (все слова запроса обязательны, порядок не важен, фильтр по городу ловит позиции с пустым складом по городу поставщика, фасеты городов/единиц) и страница /suppliers/prices. Прогнано на тестовой выгрузке: 9 420 позиций, 6 поставщиков (Металлсервис 6 543, Волхонка 1 030, Севзапметалл 678, Континенталь 617, Санеста 430, Феррум 122), 12 городов. ОСТАЛОСЬ: LLM-извлечение по остальным поставщикам (упирается в API-ключ DeepSeek), матчинг позиций со справочниками Sortament/Mark, автообновление прайсов по расписанию", state: "doing" },
+        { id: "crm-agent-calc",  name: "Агент-расчётчик: заявка → база поставщиков → счёт нам на правку цен/наценки", state: "next" },
+        { id: "crm-agent-price", name: "Агент: запрос цен у поставщиков", state: "next" },
+        { id: "crm-agent-cli",   name: "Агент-сборщик клиентов (list-org: регион/ОКВЭД/выручка, фильтры)", state: "next" },
+        { id: "crm-orchestr",    name: "Оркестратор агентов + чат-интерфейс к CRM (команды: выгрузка, расчёт, счёт по ИНН)", state: "next" },
+        { id: "crm-docs",        name: "Документооборот и финансовый слой (без интеграции, даёт эффект сразу): реквизиты (организация + Client/Supplier с ИНН), прайс/цены (+связка с CAD-раскроем), НДС-модуль с датами (20→22% с 2026, 10/0/без НДС), документы (счёт/УПД/акт сверки/аванс.СФ), парсер ВХОДЯЩИХ УПД от поставщиков → приход. Всё в 1С-совместимом виде. См. crm-dokumentooborot-arhitektura.md. РЕАЛИЗОВАНЫ и проверены спеки №1–7 (79 тестов): реквизиты + НДС-модуль (20→22% по дате, режимы в т.ч./сверху); прайс + смета из чертежа (CAD→работы×прайс); механика документов (снапшот, нумерация с префиксом менеджера); СЧЁТ по реальному образцу МЛТЕХ (НДС в т.ч., банк-блок, прописью, печать, ПРИМЕЧАНИЕ); УПД по образцу (статус 1, основание=ссылка на счёт, ОКЕИ, альбомная); карточка организации (реквизиты/лого/печать). Реализованы и проверены также №8–11: реестр документов на фронте, раздел «Бухгалтерия» (выпуск вне сделки), взаиморасчёты + акт сверки (сальдо по клиентам), авансовый СФ (расчётная ставка 22/122, поле 5, выпуск из оплаты — эндпоинты + печать сверены). Реализованы №12 (входящие УПД: финансы+ИНН+XML→приход+кредиторка) и №13 (акт сверки по поставщикам) — обе стороны документооборота закрыты. Реквизиты МЛТЕХ ЗАНЕСЕНЫ на /organization и сверены с ЕГРЮЛ (ОГРН 1247800094552, полное наименование исправлено на «Мобильные лазерные технологии», телефон/почта заполнены) — reference/mltex-organization-setup.md. №14 (зачёт аванса поставщику↔поступление — разнесение оплат, сальдо не меняет, НДС-вычет за 1С) реализована ✓ — механика взаиморасчётов замкнута (клиенты и поставщики, авансы обеих сторон, акты сверки). Мультиорг-фильтр реестра решили не делать пофильтрово — в редизайне сделаем ГЛОБАЛЬНЫЙ переключатель организации (фильтрует всё сразу; данные organizationId уже в снапшотах). Осталось по слою: выгрузка в 1С/ЭДО (вопрос формата, не механики)", state: "doing" },
+        { id: "crm-1c",          name: "Синергия с 1С:УНФ 3.0 (Fresh). Проверено: OData/REST и внешние печатные формы в Fresh доступны → интеграция реальна. Составлена карта болей→решений (см. 1c-boli-i-resheniya.md). Быстрый выигрыш: внешняя печатная форма УПД (переживает обновления, стоп 5000₽). Фундамент: синхронизация справочников (контрагенты по ИНН, номенклатура) + авто-счета/УПД с корректным НДС из CRM. Найм/налог.отчётность остаются в 1С", state: "next" },
+        { id: "crm-deploy",      name: "Продакшн-деплой (Render)", state: "next" },
+        { id: "crm-notify",      name: "Уведомления, экспорт, PWA-офлайн", state: "next" }
+      ],
+      materials: [
+        { type: "folder", label: "Папка с кодом (mltex)", url: "file:///C:/Projects/mltex" },
+        { type: "file",   label: "conversion-fix-spec.md", url: "file:///C:/Projects/mltex/conversion-fix-spec.md" },
+        { type: "file",   label: "conversion-offcut-spec.md", url: "file:///C:/Projects/mltex/conversion-offcut-spec.md" },
+        { type: "file",   label: "crm-bug-batch-numbering.md", url: "file:///C:/Projects/mltex/crm-bug-batch-numbering.md" },
+        { type: "file",   label: "crm-spec-reconcile-and-pipes.md", url: "file:///C:/Projects/mltex/crm-spec-reconcile-and-pipes.md" },
+        { type: "folder", label: "Парсер поставщиков (parser-metallopoisk)", url: "file:///C:/Projects/parser-metallopoisk" },
+        { type: "folder", label: "CAD-расчёт (cad-estimator)", url: "file:///C:/Projects/mltex/cad-estimator" },
+        { type: "file",   label: "crm-spec-cad-estimator.md", url: "file:///C:/Projects/mltex/crm-spec-cad-estimator.md" },
+        { type: "file",   label: "рама-НК-спецификация.xlsx (пример вывода)", url: "file:///C:/Projects/mltex/cad-estimator/%D1%80%D0%B0%D0%BC%D0%B0-%D0%9D%D0%9A-%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F.xlsx" },
+        { type: "file",   label: "postavshiki-baza-plan.md (источники + распознавание перекупов)", url: "file:///C:/Projects/mltex/postavshiki-baza-plan.md" },
+        { type: "file",   label: "crm-spec-supplier-base.md (импорт базы + прайс-листы — спека)", url: "file:///C:/Projects/mltex/crm-spec-supplier-base.md" },
+        { type: "file",   label: "crm-spec-price-search.md (импорт прайсов + поиск по городу — реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-price-search.md" },
+        { type: "file",   label: "reference/parser/prices-csv-columns.md (контракт prices_export.csv)", url: "file:///C:/Projects/mltex/reference/parser/prices-csv-columns.md" },
+        { type: "file",   label: "enrich/pipeline.md (схема воронки)", url: "file:///C:/Projects/parser-metallopoisk/enrich/pipeline.md" },
+        { type: "folder", label: "Собранные источники (output/sources)", url: "file:///C:/Projects/parser-metallopoisk/output/sources" },
+        { type: "folder", label: "Фильтр ЕГРЮЛ по ОКВЭД (egrul)", url: "file:///C:/Projects/parser-metallopoisk/egrul" },
+        { type: "file",   label: "1c-boli-i-resheniya.md (карта болей 1С→решения)", url: "file:///C:/Projects/mltex/1c-boli-i-resheniya.md" },
+        { type: "file",   label: "crm-dokumentooborot-arhitektura.md (документы, НДС, реквизиты)", url: "file:///C:/Projects/mltex/crm-dokumentooborot-arhitektura.md" },
+        { type: "file",   label: "crm-spec-rekvizity-nds.md (спека №1 — реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-rekvizity-nds.md" },
+        { type: "file",   label: "crm-spec-price-cad.md (спека №2 — прайс + CAD, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-price-cad.md" },
+        { type: "file",   label: "crm-spec-front-price-cad.md (спека №3 — фронт, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-front-price-cad.md" },
+        { type: "file",   label: "crm-spec-dxf-browser.md (спека №4 — DXF в браузере, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-dxf-browser.md" },
+        { type: "file",   label: "crm-spec-doc-invoice.md (спека №5 — документы + счёт, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-doc-invoice.md" },
+        { type: "file",   label: "crm-spec-doc-upd.md (спека №6 — УПД, по реальному образцу)", url: "file:///C:/Projects/mltex/crm-spec-doc-upd.md" },
+        { type: "file",   label: "reference/upd-primer.pdf (эталон формы УПД)", url: "file:///C:/Projects/mltex/reference/upd-primer.pdf" },
+        { type: "file",   label: "crm-spec-org-schet.md (спека №7 — реквизиты организации + счёт по образцу)", url: "file:///C:/Projects/mltex/crm-spec-org-schet.md" },
+        { type: "file",   label: "reference/schet-primer.pdf (эталон счёта МЛТЕХ, НДС в т.ч.)", url: "file:///C:/Projects/mltex/reference/schet-primer.pdf" },
+        { type: "file",   label: "crm-spec-doc-registry.md (спека №8 — реестр документов, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-doc-registry.md" },
+        { type: "file",   label: "crm-spec-buhgalteria.md (спека №9 — Бухгалтерия + создание документов вне сделки, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-buhgalteria.md" },
+        { type: "file",   label: "crm-spec-vzaimoraschety-akt.md (спека №10 — взаиморасчёты + акт сверки, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-vzaimoraschety-akt.md" },
+        { type: "file",   label: "crm-spec-advance-invoice.md (спека №11 — авансовый счёт-фактура, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-advance-invoice.md" },
+        { type: "file",   label: "crm-spec-incoming-upd.md (спека №12 — входящие УПД: финансы+ИНН+XML→приход+кредиторка, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-incoming-upd.md" },
+        { type: "file",   label: "crm-spec-supplier-act.md (спека №13 — акт сверки по поставщикам, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-supplier-act.md" },
+        { type: "file",   label: "crm-spec-supplier-advance-offset.md (спека №14 — зачёт аванса поставщику↔поступление, реализована ✓)", url: "file:///C:/Projects/mltex/crm-spec-supplier-advance-offset.md" },
+        { type: "folder", label: "Эталонные DXF-фикстуры (cad-estimator/fixtures)", url: "file:///C:/Projects/mltex/cad-estimator/fixtures" }
+      ]
+    },
+    {
+      id: "biz-automation",
+      title: "Автоматизация локальных бизнесов",
+      bet: false,
+      status: "active",
+      priority: "mid",
+      desc: "Пакет «сайт + CRM + боты» для локального бизнеса. Два канала лидов: прямой обзвон по базе Ангарска + карточки на фриланс-площадках (Kwork/FL.ru/Profi/YouDo).",
+      tasks: [
+        { id: "biz-niches",     name: "Целевые ниши определены (Tier 1/2, ICP + чек-лист квалификации)", state: "done" },
+        { id: "biz-angarsk",    name: "База клиентов Ангарск: 79 орг., обогащена, приоритизирована (Google Sheet)", state: "done" },
+        { id: "biz-cards",      name: "Карточки для фриланс-площадок + цены (Kwork/FL.ru/Profi/YouDo)", state: "done" },
+        { id: "biz-portfolio",  name: "Портфолио: 6 кейсов SharconAI переупаковано под ниши", state: "done" },
+        { id: "biz-leadtracker", name: "Ведение полевых лидов: Google-таблица (где были/итог/контакт/статус — воронка) + Telegram-бот с AI-разбором (OpenRouter, свободный от гео-лимитов, + откат на правила). Ребята заносят лид одним сообщением боту — строка сама раскладывается по колонкам. Реализовано и работает", state: "done" },
+        { id: "biz-grillage",   name: "Салон «Грильяж» — созвон с владельцем", state: "doing", date: "5 авг" },
+        { id: "biz-samozan",    name: "Оформить самозанятость (НПД) для приёма платежей", state: "next" },
+        { id: "biz-kwork",      name: "Опубликовать карточки на Kwork (после статуса)", state: "next" },
+        { id: "biz-covers",     name: "Обложки для кворков (визуал под клики)", state: "next" },
+        { id: "biz-script",     name: "База вопросов/ответов из звонков (после первых звонков)", state: "next" },
+        { id: "biz-firstclient", name: "Первый платящий клиент", state: "next" }
+      ],
+      materials: [
+        { type: "sheet",  label: "База Ангарск — Google Таблица", url: "https://docs.google.com/spreadsheets/d/19hujk6hk61jsodWMo-ukfx-j7FfBPl4pWO2n300FjeI/edit" },
+        { type: "file",   label: "angarsk-client-base.xlsx", url: "file:///C:/Projects/mltex/angarsk-client-base.xlsx" },
+        { type: "file",   label: "freelance-cards.md", url: "file:///C:/Projects/mltex/freelance-cards.md" },
+        { type: "file",   label: "target-businesses.md", url: "file:///C:/Projects/mltex/target-businesses.md" }
+      ]
+    },
+    {
+      id: "marketing",
+      title: "Маркетинг и продвижение (SMM + реклама + AI-лидген)",
+      bet: false,
+      status: "idea",
+      priority: "mid",
+      desc: "МОДУЛЬ ВНУТРИ основной CRM (не отдельный продукт) — в роадмапе вынесен отдельной карточкой только для наглядности отслеживания. Инструменты маркетолога в едином окне: ведение групп (Telegram/VK/Instagram и др.), контент-план и постинг, тесты рекламных связок и креативов, AI-генерация контента и дешёвый лидген, сквозная аналитика лидов из каналов в общую воронку CRM. Часть общего видения — одна автоматизированная система под все бизнес-процессы бизнеса.",
+      tasks: [
+        { id: "mkt-plan",      name: "Каналы и метрики: охваты, CPL, конверсия лид→сделка; что тестируем", state: "next" },
+        { id: "mkt-smm",       name: "Ведение групп: контент-план + расписание постов (TG/VK/Instagram)", state: "next" },
+        { id: "mkt-ai-content", name: "AI-генерация контента: посты, креативы, оферы под ниши", state: "next" },
+        { id: "mkt-ads",       name: "Тесты рекламных связок/креативов + учёт результатов (A/B)", state: "next" },
+        { id: "mkt-leadgen",   name: "Дешёвый лидген через AI-инструменты + захват в воронку", state: "next" },
+        { id: "mkt-analytics", name: "Сквозная аналитика: лиды из каналов → единая воронка в CRM", state: "next" }
+      ]
+    },
+    {
+      id: "training",
+      title: "Обучение новых сотрудников",
+      bet: false,
+      status: "planned",
+      priority: "mid",
+      desc: "МОДУЛЬ ВНУТРИ CRM (отдельная карточка в роадмапе — только для наглядности отслеживания). Программа онбординга новых ребят: продажи, материаловедение (металлопрокат, марки, сплавы, ГОСТ), работа в CRM и на складе. Литература есть — детальный план составим при старте. Часть общего видения: одна система под все бизнес-процессы.",
+      tasks: [
+        { id: "train-plan",     name: "Составить план обучения (модули, этапы, сроки, аттестация)", state: "next" },
+        { id: "train-sales",    name: "Модуль: продажи (скрипты, воронка, работа с возражениями)", state: "next" },
+        { id: "train-material", name: "Модуль: материаловедение (сортамент, марки, сплавы, ГОСТ)", state: "next" },
+        { id: "train-crm",      name: "Модуль: работа в CRM и на складе", state: "next" },
+        { id: "train-lit",      name: "Систематизировать имеющуюся литературу в конспекты/материалы", state: "next" }
+      ]
+    },
+    {
+      id: "yt-tiktok-farms",
+      title: "Фермы YouTube / TikTok",
+      bet: false,
+      status: "idea",
+      priority: "low",
+      desc: "Тест-направление: как стабильно набирать просмотры через фермы контента на YouTube и TikTok.",
+      tasks: [
+        { id: "farm-test",   name: "Затестить механику набора просмотров", state: "next" },
+        { id: "farm-method", name: "Найти рабочую схему / метрику", state: "next" }
+      ]
+    },
+    {
+      id: "biz-strategy",
+      title: "Продукт → бизнес: IP и монетизация",
+      bet: false,
+      status: "idea",
+      priority: "mid",
+      desc: "Обсудили 22.07, вернуться. Это не одна CRM, а НЕСКОЛЬКО отделимых продуктов (CRM, движок поиска/фильтрации поставщиков — воронка, маркетинговый слой), каждый можно продавать отдельно. Ров — не код (копируется), а чистая самообучающаяся база поставщиков РФ с разметкой (перекуп/стройка/завод) + доменный классификатор. Данные + экспертиза + распространение. Патент на софт/алгоритм/бизнес-метод в РФ невозможен (ст. 1350 ГК) — защищаемся другими инструментами. Я не юрист: финал по IP — за патентным поверенным.",
+      tasks: [
+        { id: "biz-ip-lawyer",   name: "Консультация патентного поверенного (патент на софт в РФ нельзя — ст. 1350 ГК; выбрать инструменты защиты)", state: "next" },
+        { id: "biz-ip-po",       name: "Свидетельство о госрегистрации программы для ЭВМ (Роспатент) — авторство + приоритет", state: "next" },
+        { id: "biz-ip-bd",       name: "Свидетельство о госрегистрации базы данных (наша база поставщиков; право изготовителя БД, ст. 1334 ГК)", state: "next" },
+        { id: "biz-ip-tz",       name: "Товарный знак на название/бренд продукта", state: "next" },
+        { id: "biz-ip-nou",      name: "Ноу-хау / коммерческая тайна на логику классификации (overrides, ансамбль) — режим КТ вместо патента", state: "next" },
+        { id: "biz-model-wedge", name: "Выбрать первый клин монетизации — скорее данные/лидоген (data-as-a-service): быстрая выручка, база уже есть", state: "next" },
+        { id: "biz-products",    name: "Разложить на продаваемые продукты: вертикальная CRM (SaaS) / данные-лиды / воронка как услуга / маркетинг-слой", state: "next" },
+        { id: "biz-pilots",      name: "2–3 пилотных клиента-трейдера — подтвердить готовность платить (dogfood уже идёт)", state: "next" },
+        { id: "biz-legal",       name: "IT-юрлицо под IP + IT-аккредитация и налоговые льготы", state: "next" },
+        { id: "biz-doc",         name: "Собрать деловой документ: чек-лист защиты IP (что/где/как, сроки, пошлины Роспатента) + план монетизации + ресёрч конкурентов РФ (вертикальные SaaS/данные для металлоторговли)", state: "next" }
+      ],
+      materials: [
+        { type: "file",   label: "issledovanie-uluchshenie-bazy.md (ресёрч по усилению базы)", url: "file:///C:/Projects/parser-metallopoisk/issledovanie-uluchshenie-bazy.md" },
+        { type: "folder", label: "Парсер поставщиков (parser-metallopoisk)", url: "file:///C:/Projects/parser-metallopoisk" }
+      ]
+    }
+  ]
+};
+
+var STORE_KEY = "roadmap_checks_v1";
+var statusMap = { active: ["st-active","В работе"], idea: ["st-idea","Идея / тест"], pause: ["st-pause","На паузе"], done: ["st-done","Готово"], planned: ["st-plan","Запланировано"] };
+var prioMap = { high: ["pr-high","Высокий приоритет"], mid: ["pr-mid","Средний приоритет"], low: ["pr-low","Низкий приоритет"] };
+
+function loadChecks() {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; }
+}
+function saveChecks(c) {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(c)); } catch (e) {}
+}
+
+var checks = loadChecks();
+
+function isDone(t) {
+  if (t.id in checks) return checks[t.id];
+  return t.state === "done";
+}
+
+function matIcon(type) {
+  if (type === "sheet") return "📊";
+  if (type === "folder") return "📁";
+  if (type === "web") return "🌐";
+  return "📄";
+}
+
+function render() {
+  var proj = document.getElementById("projects");
+  proj.innerHTML = "";
+  var totalTasks = 0, totalDone = 0;
+
+  DATA.projects.forEach(function (p) {
+    var done = p.tasks.filter(isDone).length;
+    var total = p.tasks.length;
+    totalTasks += total; totalDone += done;
+    var pct = total ? Math.round(done / total * 100) : 0;
+
+    var card = document.createElement("div");
+    card.className = "card" + (p.bet ? " bet" : "");
+    var st = statusMap[p.status];
+    var pr = prioMap[p.priority];
+
+    card.innerHTML =
+      '<div class="card-head">' +
+        '<div class="card-title">' + p.title + ' ' + (p.bet ? '<span class="bet-flag">ставка</span>' : '') + '</div>' +
+        '<div class="badges">' +
+          '<span class="badge ' + st[0] + '">' + st[1] + '</span>' +
+          '<span class="badge ' + pr[0] + '">' + pr[1] + '</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="desc">' + p.desc + '</div>' +
+      '<div class="progress-row">' +
+        '<div class="bar"><span style="width:' + pct + '%"></span></div>' +
+        '<div class="progress-txt">' + done + ' / ' + total + ' &middot; ' + pct + '%</div>' +
+      '</div>' +
+      '<ul class="tasks"></ul>';
+
+    var ul = card.querySelector(".tasks");
+    p.tasks.forEach(function (t) {
+      var d = isDone(t);
+      var li = document.createElement("li");
+      li.className = "task" + (d ? " done" : "");
+      var showTag = "";
+      if (!d && t.state === "doing") showTag = '<span class="tag doing">В работе</span>';
+      else if (!d && t.state === "next") showTag = '<span class="tag next">Дальше</span>';
+      var dateTag = t.date ? '<span class="tag date">' + t.date + '</span>' : "";
+      li.innerHTML =
+        '<input type="checkbox" ' + (d ? "checked" : "") + ' data-id="' + t.id + '">' +
+        '<div class="t-body">' +
+          '<div class="t-name">' + t.name + '</div>' +
+          '<div class="t-meta">' + showTag + dateTag + '</div>' +
+        '</div>';
+      li.querySelector("input").addEventListener("change", function (e) {
+        checks[t.id] = e.target.checked;
+        saveChecks(checks);
+        render();
+      });
+      ul.appendChild(li);
+    });
+
+    if (p.materials && p.materials.length) {
+      var m = '<div class="materials"><div class="mlabel">Материалы</div>';
+      p.materials.forEach(function (x) {
+        m += '<a class="mat-link" href="' + x.url + '" target="_blank" rel="noopener" title="' + x.url + '">' + matIcon(x.type) + ' ' + x.label + '</a>';
+      });
+      m += '</div>';
+      card.insertAdjacentHTML("beforeend", m);
+    }
+
+    proj.appendChild(card);
+  });
+
+  var overall = totalTasks ? Math.round(totalDone / totalTasks * 100) : 0;
+  var activeCount = DATA.projects.filter(function (p) { return p.status === "active"; }).length;
+  var plannedCount = DATA.projects.filter(function (p) { return p.status === "planned" || p.status === "idea"; }).length;
+  document.getElementById("stats").innerHTML =
+    '<div class="stat"><div class="num">' + DATA.projects.length + '</div><div class="lbl">Проектов</div></div>' +
+    '<div class="stat"><div class="num">' + activeCount + '</div><div class="lbl">В работе</div></div>' +
+    '<div class="stat"><div class="num">' + plannedCount + '</div><div class="lbl">Планы / идеи</div></div>' +
+    '<div class="stat"><div class="num">' + totalDone + '/' + totalTasks + '</div><div class="lbl">Задач готово</div></div>' +
+    '<div class="stat"><div class="num">' + overall + '%</div><div class="lbl">Общий прогресс</div></div>';
+  document.getElementById("updated").textContent = "Обновлено: " + DATA.updated;
+}
+
+render();
+</script>
+</body>
+</html>

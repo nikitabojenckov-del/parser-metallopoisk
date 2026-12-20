@@ -1,0 +1,52 @@
+{
+ "city": "Тюмень",
+ "region": "Тюменская область",
+ "started": "2026-12-04T20:08:58",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 830
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 29
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2009
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 0
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 62
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 139
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T21:00:26",
+ "facts": {
+  "воронка": "Готово: voronka_тюмень.csv (87 строк)",
+  "мастер": "Мастер-база: 4183 строк (после resklad)",
+  "добор": "добрано сайтов: 26 из 32",
+  "resklad": "применено → voronka_тюмень.csv",
+  "коммит1": " 2 files changed, 65 insertions(+), 40 deletions(-)",
+  "разведка": "Поставщиков к разведке: 43",
+  "llm": "",
+  "витрина": "позиций: 180909 (клонов отсечено 66344, вне номенклатуры 61816) | ключей: 51178 | поставщиков: 116",
+  "коммит2": " 3 files changed, 9028 insertions(+), 9028 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_тюмень_20261204_2008.log"
+}

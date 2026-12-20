@@ -1,0 +1,14 @@
+{
+  "positions": [
+    {"section": "kvadrat", "params": {"size": 12}},
+    {"section": "kvadrat", "params": {"size": 20, "model": "ст3"}},
+    {"section": "lenta",   "params": {"thickness": "0.5", "width": 50}},
+    {"section": "krug",    "params": {"diametr": 20}}
+  ],
+  "geography": {
+    "primary":  ["Барнаул", "Алтайский край"],
+    "fallback": ["Новосибирская область", "Кемеровская область", "Томская область"],
+    "min_offers_threshold": 5
+  },
+  "max_pages": 10
+}

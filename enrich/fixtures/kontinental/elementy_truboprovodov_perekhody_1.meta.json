@@ -1,0 +1,139 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/perekhody_1/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 79,
+    "title": "Нержавеющие концентрические переходы для стальных труб: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Переходы",
+    "pseudo": {
+      "rows": 29,
+      "cells": 116,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 29
+      },
+      "heads": 1,
+      "head_cells": [
+        5
+      ],
+      "by_class": {
+        "product_item_container": 29,
+        "table_body": 29,
+        "table_head": 1,
+        "cost": 29
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ AISI 304 104Х52Х",
+        "-",
+        "КРАСНОДАР",
+        "1 210,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 2724,
+    "lines": 35,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 31,
+    "unique_names": 8,
+    "sample_names": [
+      "ПЕРЕХОД К",
+      "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ 12Х18Н10Т",
+      "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ 12Х18Н10Т 42,4Х3,6 -33,7Х3,2 ГОСТ",
+      "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ 12Х18Н10Т 45Х4 -38Х4 ГОСТ",
+      "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ 12Х18Н10Т 57Х4,0 - 32Х3,0 ГОСТ",
+      "ПЕРЕХОД КОНЦЕНТРИЧЕСКИЙ AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 29,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "МАРКА СТАЛИ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        "name",
+        "mark",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Переходы"
+    ]
+  },
+  "slug": "elementy_truboprovodov_perekhody_1",
+  "why": "7 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_perekhody_1.html",
+    "chars": 638021
+  }
+}

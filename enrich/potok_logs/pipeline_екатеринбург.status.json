@@ -1,0 +1,46 @@
+{
+ "city": "Екатеринбург",
+ "region": "Свердловская область",
+ "started": "2026-12-03T22:48:44",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1561
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 22
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 3376
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 60
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 81
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T00:13:54",
+ "facts": {
+  "воронка": "Готово: voronka_екатеринбург.csv (115 строк)",
+  "мастер": "Мастер-база: 3507 строк (после resklad)",
+  "добор": "добрано сайтов: 51 из 54",
+  "resklad": "применено → voronka_екатеринбург.csv",
+  "коммит1": " 2 files changed, 107 insertions(+), 67 deletions(-)",
+  "разведка": "Поставщиков к разведке: 73",
+  "витрина": "позиций: 106579 (клонов отсечено 42614, вне номенклатуры 17932) | ключей: 26011 | поставщиков: 41",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_екатеринбург_20261203_2248.log"
+}

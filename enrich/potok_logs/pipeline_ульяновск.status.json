@@ -1,0 +1,46 @@
+{
+ "city": "Ульяновск",
+ "region": "Ульяновская область",
+ "started": "2026-12-05T00:49:14",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 528
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 9
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1402
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 127
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 196
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T01:27:12",
+ "facts": {
+  "воронка": "Готово: voronka_ульяновск.csv (57 строк)",
+  "мастер": "Мастер-база: 4247 строк (после resklad)",
+  "добор": "добрано сайтов: 9 из 13",
+  "resklad": "применено → voronka_ульяновск.csv",
+  "коммит1": " 1 file changed, 44 insertions(+), 30 deletions(-)",
+  "разведка": "Поставщиков к разведке: 30",
+  "витрина": "позиций: 160543 (клонов отсечено 62081, вне номенклатуры 60532) | ключей: 51081 | поставщиков: 120",
+  "коммит2": " 3 files changed, 1 insertion(+), 33226 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_ульяновск_20261205_0049.log"
+}

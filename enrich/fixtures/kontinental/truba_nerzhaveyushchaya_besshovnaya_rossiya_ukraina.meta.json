@@ -1,0 +1,191 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/trubnyy_prokat/truba_nerzhaveyushchaya_besshovnaya/rossiya_ukraina/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 179,
+    "title": "Бесшовная нержавеющая труба производства Россия: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Труба нержавеющая бесшовная Россия",
+    "pseudo": {
+      "rows": 54,
+      "cells": 324,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 54
+      },
+      "heads": 5,
+      "head_cells": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "by_class": {
+        "product_item_container": 59,
+        "table_body": 59,
+        "table_head": 1,
+        "cost": 59
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "12Х18Н10Т",
+        "30,0",
+        "2,5",
+        "-",
+        "СПБ",
+        "1 165,40 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 3589,
+    "lines": 65,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 56,
+    "unique_names": 26,
+    "sample_names": [
+      "12Х18Н10Т",
+      "12Х18Н10Т 10,0 1,5 ГОСТ",
+      "12Х18Н10Т 10,0 2,0 ГОСТ",
+      "12Х18Н10Т 12,0 1,0 ГОСТ",
+      "12Х18Н10Т 12,0 1,5 12BХ1.5B (12Х18Н10Т) ГОСТ",
+      "12Х18Н10Т 12,0 1,5 ГОСТ",
+      "12Х18Н10Т 12,0 2,0 ГОСТ",
+      "12Х18Н10Т 12,0 2,5 ГОСТ",
+      "12Х18Н10Т 14,0 1,0 ГОСТ",
+      "12Х18Н10Т 14,0 1,5 ГОСТ",
+      "12Х18Н10Т 14,0 2,0 ГОСТ",
+      "12Х18Н10Т 2,0 0,5 ГОСТ",
+      "12Х18Н10Т 3,0 0,5 ГОСТ",
+      "12Х18Н10Т 3,0 1,0 ГОСТ",
+      "12Х18Н10Т 30,0 2,5 - СПБ",
+      "12Х18Н10Т 4,0 0,5 ГОСТ",
+      "12Х18Н10Т 42,0 4,0 - СПБ",
+      "12Х18Н10Т 6,0 1,0 - КРСК",
+      "12Х18Н10Т 6,0 1,0 ГОСТ",
+      "12Х18Н10Т 6,0 1,5 ГОСТ"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 54,
+    "heads": [
+      [
+        "12Х18Н10Т",
+        "3,0",
+        "0,5",
+        "ГОСТ 14162-79 ТЕРМ.",
+        "ЕКБ",
+        "УТОЧНИТЬ НАЛИЧИЕ",
+        "УТОЧНИТЬ НАЛИЧИЕ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "0,5",
+      "12Х18Н10Т",
+      "3,0",
+      "ГОСТ 14162-79 ТЕРМ.",
+      "ЕКБ",
+      "УТОЧНИТЬ НАЛИЧИЕ"
+    ],
+    "sections": [
+      "Труба нержавеющая бесшовная Россия"
+    ]
+  },
+  "slug": "truba_nerzhaveyushchaya_besshovnaya_rossiya_ukraina",
+  "why": "23 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "truba_nerzhaveyushchaya_besshovnaya_rossiya_ukraina.html",
+    "chars": 1068504
+  }
+}

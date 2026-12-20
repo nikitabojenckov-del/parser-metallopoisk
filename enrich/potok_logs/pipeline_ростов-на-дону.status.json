@@ -1,0 +1,46 @@
+{
+ "city": "Ростов-на-Дону",
+ "region": "Ростовская область",
+ "started": "2026-12-04T06:09:00",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 798
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 48
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2347
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 61
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 129
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T07:05:39",
+ "facts": {
+  "воронка": "Готово: voronka_ростов-на-дону.csv (83 строк)",
+  "мастер": "Мастер-база: 3635 строк (после resklad)",
+  "добор": "добрано сайтов: 28 из 34",
+  "resklad": "применено → voronka_ростов-на-дону.csv",
+  "коммит1": " 1 file changed, 71 insertions(+), 46 deletions(-)",
+  "разведка": "Поставщиков к разведке: 45",
+  "витрина": "позиций: 153445 (клонов отсечено 55426, вне номенклатуры 33571) | ключей: 45111 | поставщиков: 93",
+  "коммит2": " 3 files changed, 105 insertions(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_ростов-на-дону_20261204_0608.log"
+}

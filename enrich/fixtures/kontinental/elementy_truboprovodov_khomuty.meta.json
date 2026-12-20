@@ -1,0 +1,162 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/khomuty/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 103,
+    "title": "Нержавеющие хомуты для крепления труб AISI 304: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Хомуты",
+    "pseudo": {
+      "rows": 57,
+      "cells": 228,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 57
+      },
+      "heads": 1,
+      "head_cells": [
+        5
+      ],
+      "by_class": {
+        "product_item_container": 57,
+        "table_body": 57,
+        "table_head": 1,
+        "cost": 57
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ХОМУТ С ДЕРЖАТЕЛЕМ ТРУБНЫЙ AISI 304 DN 2",
+        "-",
+        "ЕКБ",
+        "154,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 4844,
+    "lines": 63,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 59,
+    "unique_names": 3,
+    "sample_names": [
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная",
+      "ХОМУТ С ДЕРЖАТЕЛЕМ ТРУБНЫЙ AISI"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 57,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "МАРКА СТАЛИ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        "name",
+        "mark",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Хомуты"
+    ]
+  },
+  "slug": "elementy_truboprovodov_khomuty",
+  "why": "14 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_khomuty.html",
+    "chars": 837852
+  }
+}

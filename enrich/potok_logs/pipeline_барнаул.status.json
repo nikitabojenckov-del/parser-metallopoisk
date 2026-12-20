@@ -1,0 +1,46 @@
+{
+ "city": "Барнаул",
+ "region": "Алтайский край",
+ "started": "2026-12-05T04:09:02",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 754
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 34
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1923
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 88
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 127
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T04:58:03",
+ "facts": {
+  "воронка": "Готово: voronka_барнаул.csv (67 строк)",
+  "мастер": "Мастер-база: 4293 строк (после resklad)",
+  "добор": "добрано сайтов: 16 из 22",
+  "resklad": "применено → voronka_барнаул.csv",
+  "коммит1": " 1 file changed, 57 insertions(+), 31 deletions(-)",
+  "разведка": "Поставщиков к разведке: 37",
+  "витрина": "позиций: 191323 (клонов отсечено 77748, вне номенклатуры 65007) | ключей: 52226 | поставщиков: 130",
+  "коммит2": " 2 files changed, 343 insertions(+), 343 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_барнаул_20261205_0409.log"
+}

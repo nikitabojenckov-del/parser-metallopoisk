@@ -1,0 +1,46 @@
+{
+ "city": "Саратов",
+ "region": "Саратовская область",
+ "started": "2026-12-04T22:03:33",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 822
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 47
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1973
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 115
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 128
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T22:55:06",
+ "facts": {
+  "воронка": "Готово: voronka_саратов.csv (77 строк)",
+  "мастер": "Мастер-база: 4208 строк (после resklad)",
+  "добор": "добрано сайтов: 19 из 27",
+  "resklad": "применено → voronka_саратов.csv",
+  "коммит1": " 2 files changed, 61 insertions(+), 35 deletions(-)",
+  "разведка": "Поставщиков к разведке: 37",
+  "витрина": "позиций: 180745 (клонов отсечено 69563, вне номенклатуры 62615) | ключей: 51414 | поставщиков: 120",
+  "коммит2": "нет изменений"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_саратов_20261204_2203.log"
+}

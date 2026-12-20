@@ -1,0 +1,145 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/provoloka_nerzhaveyushchaya/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 92,
+    "title": "Стальная проволока (нерж): купить с доставкой по цене производителя в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Проволока нержавеющая",
+    "pseudo": {
+      "rows": 34,
+      "cells": 170,
+      "per_row_cells": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 34
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 34,
+        "table_body": 34,
+        "table_head": 1,
+        "cost": 34
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ER316L",
+        "0.8",
+        "ИНДИЯ",
+        "ЕКБ",
+        "4 063,61 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1708,
+    "lines": 40,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 2,
+    "unique_names": 2,
+    "sample_names": [
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 34,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ДИАМЕТР",
+        "ПРОИЗВОДИТЕЛЬ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПРОИЗВОДИТЕЛЬ",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Проволока нержавеющая"
+    ]
+  },
+  "slug": "sortovoy_prokat_provoloka_nerzhaveyushchaya",
+  "why": "2 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "sortovoy_prokat_provoloka_nerzhaveyushchaya.html",
+    "chars": 789945
+  }
+}

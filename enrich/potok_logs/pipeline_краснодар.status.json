@@ -1,0 +1,52 @@
+{
+ "city": "Краснодар",
+ "region": "Краснодарский край",
+ "started": "2026-12-04T18:48:53",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1054
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 56
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2649
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 716
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 52
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 88
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T20:06:00",
+ "facts": {
+  "воронка": "Готово: voronka_краснодар.csv (117 строк)",
+  "мастер": "Мастер-база: 4159 строк (после resklad)",
+  "добор": "добрано сайтов: 35 из 38",
+  "resklad": "применено → voronka_краснодар.csv",
+  "коммит1": " 2 files changed, 98 insertions(+), 65 deletions(-)",
+  "разведка": "Поставщиков к разведке: 62",
+  "llm": "позиций добавлено: 68",
+  "витрина": "позиций: 180854 (клонов отсечено 66100, вне номенклатуры 61816) | ключей: 51178 | поставщиков: 116",
+  "коммит2": " 3 files changed, 60551 insertions(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_краснодар_20261204_1848.log"
+}

@@ -1,0 +1,27 @@
+{
+  "positions": [
+    {"section": "truba", "params": {"diametr": 76,  "thickness_wall": "3",   "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 57,  "thickness_wall": "3,5", "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 219, "thickness_wall": "6",   "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 159, "thickness_wall": "4,5", "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 89,  "thickness_wall": "4",   "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 133, "thickness_wall": "5",   "t_truba": 1, "ocink": 1}},
+    {"section": "truba", "params": {"diametr": 89,  "thickness_wall": "4",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 159, "thickness_wall": "4,5", "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 108, "thickness_wall": "4",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 219, "thickness_wall": "6",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 57,  "thickness_wall": "3,5", "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 426, "thickness_wall": "6",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 325, "thickness_wall": "6",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 32,  "thickness_wall": "3,2", "t_truba": 3}},
+    {"section": "truba", "params": {"diametr": 273, "thickness_wall": "5",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 133, "thickness_wall": "5",   "t_truba": 1}},
+    {"section": "truba", "params": {"diametr": 20,  "thickness_wall": "2,8", "t_truba": 3, "ocink": 1}}
+  ],
+  "geography": {
+    "primary":  ["Фокино", "Приморский край", "Владивосток", "Хабаровский край", "Хабаровск"],
+    "fallback": ["Новосибирск", "Новосибирская область"],
+    "min_offers_threshold": 5
+  },
+  "max_pages": 5
+}

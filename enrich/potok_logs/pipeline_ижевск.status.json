@@ -1,0 +1,52 @@
+{
+ "city": "Ижевск",
+ "region": "Удмуртская Республика",
+ "started": "2026-12-04T23:29:20",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1101
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 59
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2716
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 2
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 104
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 193
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T00:39:09",
+ "facts": {
+  "воронка": "Готово: voronka_ижевск.csv (80 строк)",
+  "мастер": "Мастер-база: 4233 строк (после resklad)",
+  "добор": "добрано сайтов: 25 из 31",
+  "resklad": "применено → voronka_ижевск.csv",
+  "коммит1": " 1 file changed, 66 insertions(+), 41 deletions(-)",
+  "разведка": "Поставщиков к разведке: 47",
+  "llm": "",
+  "витрина": "позиций: 183817 (клонов отсечено 71932, вне номенклатуры 60525) | ключей: 51685 | поставщиков: 120",
+  "коммит2": "нет изменений"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_ижевск_20261204_2329.log"
+}

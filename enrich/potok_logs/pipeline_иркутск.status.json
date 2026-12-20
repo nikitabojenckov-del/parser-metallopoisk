@@ -1,0 +1,46 @@
+{
+ "city": "Иркутск",
+ "region": "Иркутская область",
+ "started": "2026-12-05T05:04:24",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 262
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 47
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1209
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 83
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 125
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T05:33:19",
+ "facts": {
+  "воронка": "Готово: voronka_иркутск.csv (75 строк)",
+  "мастер": "Мастер-база: 4293 строк (после resklad)",
+  "добор": "добрано сайтов: 1 из 3",
+  "resklad": "применено → voronka_иркутск.csv",
+  "коммит1": " 2 files changed, 46 insertions(+), 45 deletions(-)",
+  "разведка": "Поставщиков к разведке: 24",
+  "витрина": "позиций: 191323 (клонов отсечено 77748, вне номенклатуры 65007) | ключей: 52226 | поставщиков: 130",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_иркутск_20261205_0504.log"
+}

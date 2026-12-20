@@ -1,0 +1,49 @@
+{
+ "city": "Москва",
+ "region": "Москва",
+ "started": "2026-12-02T20:40:06",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 18808
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 16
+  },
+  {
+   "name": "price_discovery",
+   "ok": false,
+   "sec": 10800,
+   "error": "код -1"
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 27
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 41
+  }
+ ],
+ "errors": [
+  "price_discovery: код -1"
+ ],
+ "ok": false,
+ "finished": "2026-12-03T04:55:12",
+ "facts": {
+  "воронка": "Готово: voronka_москва.csv (7909 строк)",
+  "мастер": "Мастер-база: 3356 строк (после resklad)",
+  "добор": "добрано сайтов: 285 из 607; авто-чистка общих доменов: -1",
+  "resklad": "применено → voronka_москва.csv",
+  "коммит1": " 2 files changed, 1409 insertions(+), 1142 deletions(-)",
+  "разведка": "",
+  "витрина": "позиций: 77166 (клонов отсечено 33663, вне номенклатуры 13802) | ключей: 21022 | поставщиков: 32",
+  "коммит2": " 3 files changed, 5400 insertions(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_москва_20261202_2040.log"
+}

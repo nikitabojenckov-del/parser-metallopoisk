@@ -1,0 +1,52 @@
+{
+ "city": "Казань",
+ "region": "Республика Татарстан",
+ "started": "2026-12-03T04:55:13",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 4879
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 9
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 4679
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 0
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 28
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 44
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-03T07:36:02",
+ "facts": {
+  "воронка": "Готово: voronka_казань.csv (1829 строк)",
+  "мастер": "Мастер-база: 3436 строк (после resklad)",
+  "добор": "добрано сайтов: 197 из 307; авто-чистка общих доменов: -1",
+  "resklad": "применено → voronka_казань.csv",
+  "коммит1": " 2 files changed, 294 insertions(+), 209 deletions(-)",
+  "разведка": "Поставщиков к разведке: 115",
+  "llm": "",
+  "витрина": "позиций: 82566 (клонов отсечено 35956, вне номенклатуры 13802) | ключей: 21160 | поставщиков: 32",
+  "коммит2": " 3 files changed, 7708 insertions(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_казань_20261203_0455.log"
+}

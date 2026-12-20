@@ -1,0 +1,147 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/shestigrannik_nerzhaveyushchiy/20kh13_2/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 84,
+    "title": "Шестигранник сталь 20Х13: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Шестигранник нержавеющий 20Х13",
+    "pseudo": {
+      "rows": 23,
+      "cells": 138,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 23
+      },
+      "heads": 1,
+      "head_cells": [
+        8
+      ],
+      "by_class": {
+        "product_item_container": 23,
+        "table_body": 23,
+        "table_head": 1,
+        "cost": 23
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "20Х13",
+        "22",
+        "ГОСТ 2879-06",
+        "-",
+        "СПБ",
+        "622,60 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1416,
+    "lines": 29,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 25,
+    "unique_names": 11,
+    "sample_names": [
+      "20Х13 12 ГОСТ",
+      "20Х13 13 ГОСТ",
+      "20Х13 14 ГОСТ",
+      "20Х13 22 ГОСТ",
+      "20Х13 24 ГОСТ",
+      "20Х13 27 ГОСТ",
+      "20Х13 30 ГОСТ",
+      "20Х13 36 ГОСТ",
+      "20Х13 41 ГОСТ",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "slug": "shestigrannik_20kh13_2",
+  "why": "23 строки, в имени стоит марка 20Х13",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "shestigrannik_20kh13_2.html",
+    "chars": 678893
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 23,
+    "heads": [
+      [
+        "Марка стали",
+        "Диаметр",
+        "ГОСТ",
+        "Страна",
+        "Регион",
+        "Кол-во / п.м.",
+        "Тонны",
+        "Стоимость"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        null,
+        "country",
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "ГОСТ",
+      "Кол-во / п.м.",
+      "Тонны"
+    ],
+    "sections": [
+      "Шестигранник нержавеющий 20Х13"
+    ],
+    "measured_on": "фикстура с диска, без сети"
+  }
+}

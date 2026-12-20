@@ -1,0 +1,42 @@
+{
+ "city": "Новосибирск",
+ "region": "",
+ "started": "2026-11-21T17:28:12",
+ "steps": [
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 43
+  },
+  {
+   "name": "price_discovery",
+   "ok": false,
+   "sec": 3030,
+   "error": "код 1"
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 20
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 33
+  }
+ ],
+ "errors": [
+  "price_discovery: код 1"
+ ],
+ "ok": false,
+ "finished": "2026-11-21T18:20:27",
+ "facts": {
+  "resklad": "применено → voronka_новосибирск.csv",
+  "мастер": "Мастер-база: 2777 строк (после resklad)",
+  "коммит1": " 2 files changed, 2779 insertions(+), 2915 deletions(-)",
+  "разведка": "Поставщиков к разведке: 60",
+  "витрина": "позиций: 93727 (вне номенклатуры пропущено 7601) | ключей: 18433 | поставщиков: 15",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_новосибирск_20261121_1728.log"
+}

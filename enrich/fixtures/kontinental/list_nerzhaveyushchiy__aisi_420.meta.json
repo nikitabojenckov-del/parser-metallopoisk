@@ -1,0 +1,118 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/list_nerzhaveyushchiy_/aisi_420/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 60,
+    "title": "Лист нержавеющий AISI 420: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Лист нержавеющий AISI 420",
+    "pseudo": {
+      "rows": 5,
+      "cells": 25,
+      "per_row_cells": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 5
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 5,
+        "table_body": 5,
+        "table_head": 1,
+        "cost": 5
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 420",
+        "№1",
+        "10,0X1500X6000",
+        "ЕКБ",
+        "279 792,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 713,
+    "lines": 11,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 7,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 5,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ПОВЕРХНОСТЬ",
+        "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПОВЕРХНОСТЬ",
+      "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Лист нержавеющий AISI 420"
+    ]
+  },
+  "slug": "list_nerzhaveyushchiy__aisi_420",
+  "why": "9 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "list_nerzhaveyushchiy__aisi_420.html",
+    "chars": 481608
+  }
+}

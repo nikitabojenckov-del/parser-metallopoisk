@@ -1,0 +1,207 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/trubnyy_prokat/truba_nerzhaveyushchaya_besshovnaya/kitay/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 182,
+    "title": "Трубы стальные производства Китай: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Труба нержавеющая бесшовная Китай",
+    "pseudo": {
+      "rows": 50,
+      "cells": 300,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 50
+      },
+      "heads": 25,
+      "head_cells": [
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "by_class": {
+        "product_item_container": 75,
+        "table_body": 75,
+        "table_head": 1,
+        "cost": 75
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "12Х18Н10Т",
+        "38,0",
+        "3,0",
+        "-",
+        "СПБ",
+        "1 567,20 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 3122,
+    "lines": 67,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 53,
+    "unique_names": 33,
+    "sample_names": [
+      "08-12Х18Н10Т",
+      "12Х18Н10Т",
+      "12Х18Н10Т 10,0 1,0 - ЕКБ",
+      "12Х18Н10Т 10,0 1,0 - ТЮМЕНЬ",
+      "12Х18Н10Т 10,0 1,5 - ЕКБ",
+      "12Х18Н10Т 10,0 1,5 - ТЮМЕНЬ",
+      "12Х18Н10Т 14,0 2,0 ГОСТ",
+      "12Х18Н10Т 16,0 2,0 ГОСТ",
+      "12Х18Н10Т 18,0 2,0 - ЕКБ",
+      "12Х18Н10Т 18,0 2,0 - ТЮМЕНЬ",
+      "12Х18Н10Т 20,0 2,5 - ЕКБ",
+      "12Х18Н10Т 20,0 2,5 - ТЮМЕНЬ",
+      "12Х18Н10Т 38,0 3,0 - ЕКБ",
+      "12Х18Н10Т 38,0 3,0 - ИЖЕВСК",
+      "12Х18Н10Т 38,0 3,0 - СПБ",
+      "12Х18Н10Т 38,0 3,0 - ТЮМЕНЬ",
+      "12Х18Н10Т 48,0 4,0 - ЕКБ",
+      "12Х18Н10Т 48,0 4,0 - СПБ",
+      "12Х18Н10Т 48,0 4,0 - ТЮМЕНЬ",
+      "12Х18Н10Т 57,0 4,0 - ЕКБ"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 52,
+    "heads": [
+      [
+        "12Х18Н10Т",
+        "159,0",
+        "6,0",
+        "-",
+        "МСК",
+        "УТОЧНИТЬ НАЛИЧИЕ",
+        "УТОЧНИТЬ НАЛИЧИЕ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "-",
+      "12Х18Н10Т",
+      "159,0",
+      "6,0",
+      "МСК",
+      "УТОЧНИТЬ НАЛИЧИЕ"
+    ],
+    "sections": [
+      "Труба нержавеющая бесшовная Китай"
+    ]
+  },
+  "slug": "truba_nerzhaveyushchaya_besshovnaya_kitay",
+  "why": "13 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "truba_nerzhaveyushchaya_besshovnaya_kitay.html",
+    "chars": 1247574
+  }
+}

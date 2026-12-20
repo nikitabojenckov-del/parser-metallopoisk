@@ -1,0 +1,141 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/klapan_obratnyy/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 81,
+    "title": "Клапан обратный: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Клапан обратный",
+    "pseudo": {
+      "rows": 35,
+      "cells": 140,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 35
+      },
+      "heads": 1,
+      "head_cells": [
+        5
+      ],
+      "by_class": {
+        "product_item_container": 35,
+        "table_body": 35,
+        "table_head": 1,
+        "cost": 35
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "DIN КЛАПАН ОБРАТНЫЙ AISI 304 Р/С DN25 (2",
+        "AISI 304",
+        "ЕКБ",
+        "2 431,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 3142,
+    "lines": 41,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 37,
+    "unique_names": 4,
+    "sample_names": [
+      "DIN КЛАПАН ОБРАТНЫЙ AISI",
+      "SMS КЛАПАН ОБРАТНЫЙ AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 35,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "МАРКА СТАЛИ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        "name",
+        "mark",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Клапан обратный"
+    ]
+  },
+  "slug": "elementy_truboprovodov_klapan_obratnyy",
+  "why": "35 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_klapan_obratnyy.html",
+    "chars": 676070
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/flanets_vorotnikovyy/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 64,
+    "title": "Фланец стальной воротниковый ГОСТ: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Фланец воротниковый",
+    "pseudo": {
+      "rows": 18,
+      "cells": 72,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 18
+      },
+      "heads": 1,
+      "head_cells": [
+        5
+      ],
+      "by_class": {
+        "product_item_container": 18,
+        "table_body": 18,
+        "table_head": 1,
+        "cost": 18
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ФЛАНЕЦ ВОРОТНИКОВЫЙ 50-40-11-1-В 12Х18Н1",
+        "-",
+        "ЕКБ",
+        "4 180,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1826,
+    "lines": 24,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 20,
+    "unique_names": 14,
+    "sample_names": [
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 10-16 12Х18Н10Т 12Х18Н10Т ЕКБ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 10-16 12Х18Н10Т 12Х18Н10Т ТЮМЕНЬ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 32-10 12Х18Н10Т 12Х18Н10Т ЕКБ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 32-10 12Х18Н10Т 12Х18Н10Т ТЮМЕНЬ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 80-63 12Х18Н10Т 12Х18Н10Т ЕКБ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 1- 80-63 12Х18Н10Т 12Х18Н10Т ТЮМЕНЬ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 3- 40-16 12Х18Н10Т 12Х18Н10Т ЕКБ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 3- 40-16 12Х18Н10Т 12Х18Н10Т ТЮМЕНЬ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 50-16-11-1-B12Х18Н10Т ГОСТ",
+      "ФЛАНЕЦ ВОРОТНИКОВЫЙ 50-40-11-1-В 12Х18Н10Т ГОСТ"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 18,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "МАРКА СТАЛИ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        "name",
+        "mark",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Фланец воротниковый"
+    ]
+  },
+  "slug": "elementy_truboprovodov_flanets_vorotnikovyy",
+  "why": "18 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_flanets_vorotnikovyy.html",
+    "chars": 550434
+  }
+}

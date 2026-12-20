@@ -1,0 +1,52 @@
+{
+ "city": "Воронеж",
+ "region": "Воронежская область",
+ "started": "2026-12-04T14:49:08",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 783
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 18
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2250
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 841
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 51
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 96
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T15:56:37",
+ "facts": {
+  "воронка": "Готово: voronka_воронеж.csv (93 строк)",
+  "мастер": "Мастер-база: 4072 строк (после resklad)",
+  "добор": "добрано сайтов: 27 из 30",
+  "resklad": "применено → voronka_воронеж.csv",
+  "коммит1": " 1 file changed, 78 insertions(+), 47 deletions(-)",
+  "разведка": "Поставщиков к разведке: 54",
+  "llm": "позиций добавлено: 377",
+  "витрина": "позиций: 175255 (клонов отсечено 62557, вне номенклатуры 57376) | ключей: 50306 | поставщиков: 113",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_воронеж_20261204_1449.log"
+}

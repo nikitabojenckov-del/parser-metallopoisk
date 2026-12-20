@@ -1,0 +1,154 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/krug_nerzhaveyushchiy/aisi_431/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 114,
+    "title": "Круг AISI 431: купить с доставкой по цене производителя в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Круг нержавеющий AISI 431",
+    "pseudo": {
+      "rows": 46,
+      "cells": 184,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 46
+      },
+      "heads": 1,
+      "head_cells": [
+        6
+      ],
+      "by_class": {
+        "product_item_container": 46,
+        "table_body": 46,
+        "table_head": 1,
+        "cost": 46
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 431",
+        "20",
+        "МСК",
+        "420,60 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 1828,
+    "lines": 52,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 48,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 46,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ДИАМЕТР КРУГА",
+        "РЕГИОН",
+        "КОЛ-ВО / П.М.",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      6
+    ],
+    "fields": [
+      [
+        "mark",
+        "size",
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / П.М.",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Круг нержавеющий AISI 431"
+    ]
+  },
+  "slug": "krug_nerzhaveyushchiy_aisi_431",
+  "why": "18 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "krug_nerzhaveyushchiy_aisi_431.html",
+    "chars": 916682
+  }
+}

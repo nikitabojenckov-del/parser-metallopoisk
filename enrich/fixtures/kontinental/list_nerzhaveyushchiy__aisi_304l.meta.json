@@ -1,0 +1,115 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/ploskiy_prokat/list_nerzhaveyushchiy_/aisi_304l/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 56,
+    "title": "Купить лист нержавеющий марки AISI 304L в Санкт-Петербурге| Интернет магазин нержавеющей стали - Континенталь",
+    "h1": "Лист нержавеющий AISI 304L",
+    "pseudo": {
+      "rows": 2,
+      "cells": 10,
+      "per_row_cells": [
+        5,
+        5
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 2
+      },
+      "heads": 1,
+      "head_cells": [
+        7
+      ],
+      "by_class": {
+        "product_item_container": 2,
+        "table_body": 2,
+        "table_head": 1,
+        "cost": 2
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 304L",
+        "№1",
+        "6,0X1500X6000",
+        "ЕКБ",
+        "131 457,60 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 741,
+    "lines": 9,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 4,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 2,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "ПОВЕРХНОСТЬ",
+        "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      7
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ",
+      "ПОВЕРХНОСТЬ",
+      "ТОЛЩИНА/ШИРИНА/ДЛИНА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Лист нержавеющий AISI 304L"
+    ]
+  },
+  "slug": "list_nerzhaveyushchiy__aisi_304l",
+  "why": "2 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "list_nerzhaveyushchiy__aisi_304l.html",
+    "chars": 449247
+  }
+}

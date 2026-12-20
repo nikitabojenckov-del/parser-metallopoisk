@@ -1,0 +1,208 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/trubnyy_prokat/truba_nerzhaveyushchaya_svarnaya/truba_nerzhaveyushchaya_svarnaya_kruglaya/201/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 189,
+    "title": "Труба нержавеющая AISI 201: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Труба нержавеющая сварная круглая 201",
+    "pseudo": {
+      "rows": 45,
+      "cells": 270,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 45
+      },
+      "heads": 53,
+      "head_cells": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "by_class": {
+        "product_item_container": 98,
+        "table_body": 98,
+        "table_head": 1,
+        "cost": 98
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 201",
+        "16",
+        "1,0",
+        "ЗЕРКАЛЬНАЯ",
+        "МСК",
+        "810,81 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 4273,
+    "lines": 104,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 48,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 47,
+    "heads": [
+      [
+        "AISI 201",
+        "14",
+        "1,5",
+        "ЗЕРКАЛЬНАЯ",
+        "ТЮМЕНЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "1,5",
+      "14",
+      "AISI 201",
+      "ЗЕРКАЛЬНАЯ",
+      "ТЮМЕНЬ"
+    ],
+    "sections": [
+      "Труба нержавеющая сварная круглая 201"
+    ]
+  },
+  "slug": "truba_nerzhaveyushchaya_svarnaya_kruglaya_201",
+  "why": "6 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "truba_nerzhaveyushchaya_svarnaya_kruglaya_201.html",
+    "chars": 1520070
+  }
+}

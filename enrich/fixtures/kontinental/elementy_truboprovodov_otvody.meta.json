@@ -1,0 +1,173 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/elementy_truboprovodov/otvody/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 108,
+    "title": "Нержавеющие отводы AISI 304 и 12х18н10т: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Отводы",
+    "pseudo": {
+      "rows": 49,
+      "cells": 196,
+      "per_row_cells": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 49
+      },
+      "heads": 11,
+      "head_cells": [
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "by_class": {
+        "product_item_container": 59,
+        "table_body": 59,
+        "table_head": 1,
+        "cost": 59
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "ОТВОД СВАРНОЙ 90° AISI 316 355,6Х3,0",
+        "-",
+        "СПБ",
+        "27 720,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 4339,
+    "lines": 60,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 52,
+    "unique_names": 12,
+    "sample_names": [
+      "ОТВОД",
+      "ОТВОД 18,0Х3,0 ММ 12Х18Н10Т 90ГР. ГОСТ",
+      "ОТВОД 25,0Х3,0 ММ 12Х18Н10Т 90 ГР ОСТ 36-42-81 90ГР. 12Х18Н10Т СПБ",
+      "ОТВОД 25,0Х3,0 ММ 12Х18Н10Т 90 ГР. 12Х18Н10Т СПБ",
+      "ОТВОД 42,4Х2,6 ММ 12Х18Н10Т 90 ГР. 1,5 ДУ 12Х18Н10Т ЧЕЛЯБИНСК",
+      "ОТВОД 48,0Х3,0 ММ 12Х18Н10Т 90 ГР. КИТАЙ 1,5ДУ 12Х18Н10Т СПБ",
+      "ОТВОД 60,3Х3,0 ММ 12Х18Н10Т 90 ГР. 12Х18Н10Т ЕКБ",
+      "ОТВОД БЕСШОВНЫЙ 60° ГОСТ",
+      "ОТВОД БЕСШОВНЫЙ 90° ГОСТ",
+      "ОТВОД СВАРНОЙ 90° AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 51,
+    "heads": [
+      [
+        "НАИМЕНОВАНИЕ",
+        "МАРКА СТАЛИ",
+        "РЕГИОН",
+        "КОЛ-ВО / ШТ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      5
+    ],
+    "fields": [
+      [
+        "name",
+        "mark",
+        "city",
+        null,
+        "price"
+      ]
+    ],
+    "has_name": true,
+    "unknown_labels": [
+      "КОЛ-ВО / ШТ"
+    ],
+    "sections": [
+      "Отводы"
+    ]
+  },
+  "slug": "elementy_truboprovodov_otvody",
+  "why": "6 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "elementy_truboprovodov_otvody.html",
+    "chars": 853025
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "url": "https://spb.kontinental.ru/catalog/sortovoy_prokat/ugolok_nerzhaveyushchiy/ugolok_304/",
+  "structure": {
+    "tables": [],
+    "tables_n": 0,
+    "rows_total": 0,
+    "cells_total": 0,
+    "nonempty_total": 0,
+    "rows_ge2_total": 0,
+    "fallback_nodes": 105,
+    "title": "Угол нержавеющий AISI 304: купить с доставкой в Санкт-Петербурге — Интернет-магазин Континенталь",
+    "h1": "Нержавеющий уголок 304",
+    "pseudo": {
+      "rows": 38,
+      "cells": 228,
+      "per_row_cells": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "row_signatures": {
+        "div.article-page__table-body.product-item-container": 38
+      },
+      "heads": 1,
+      "head_cells": [
+        8
+      ],
+      "by_class": {
+        "product_item_container": 38,
+        "table_body": 38,
+        "table_head": 1,
+        "cost": 38
+      },
+      "tables": 0,
+      "table_tr": 0,
+      "first_row_cells_text": [
+        "AISI 304",
+        "30Х30",
+        "ИНДИЯ",
+        "3",
+        "МСК",
+        "518,00 РУБ"
+      ]
+    }
+  },
+  "grab_js": {
+    "chars": 2068,
+    "lines": 44,
+    "truncated_at_6000": false,
+    "first_line_chars": 147
+  },
+  "regex_path": {
+    "rows": 40,
+    "unique_names": 3,
+    "sample_names": [
+      "AISI",
+      "Труба нержавеющая сварная круглая",
+      "Труба нержавеющая сварная профильная"
+    ]
+  },
+  "grid": {
+    "tables": 1,
+    "rows": 38,
+    "heads": [
+      [
+        "МАРКА СТАЛИ",
+        "СЕЧЕНИЕ",
+        "СТРАНА ПРОИЗВОДИТЕЛЬ",
+        "ТОЛЩИНА УГОЛКА/ШВЕЛЛЕРА",
+        "РЕГИОН",
+        "КОЛ-ВО / П.М.",
+        "ТОННЫ",
+        "СТОИМОСТЬ"
+      ]
+    ],
+    "head_n": [
+      8
+    ],
+    "fields": [
+      [
+        "mark",
+        null,
+        "country",
+        null,
+        "city",
+        null,
+        null,
+        "price"
+      ]
+    ],
+    "has_name": false,
+    "unknown_labels": [
+      "КОЛ-ВО / П.М.",
+      "СЕЧЕНИЕ",
+      "ТОЛЩИНА УГОЛКА/ШВЕЛЛЕРА",
+      "ТОННЫ"
+    ],
+    "sections": [
+      "Нержавеющий уголок 304"
+    ]
+  },
+  "slug": "ugolok_nerzhaveyushchiy_ugolok_304",
+  "why": "24 строк в catalog_items.csv",
+  "capture": {
+    "wait_until": "domcontentloaded",
+    "pause_ms": 2200,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "locale": "ru-RU",
+    "viewport": {
+      "width": 1400,
+      "height": 950
+    },
+    "headless": true
+  },
+  "html": {
+    "file": "ugolok_nerzhaveyushchiy_ugolok_304.html",
+    "chars": 844461
+  }
+}

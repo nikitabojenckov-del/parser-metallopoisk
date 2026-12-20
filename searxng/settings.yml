@@ -1,0 +1,23 @@
+# SearXNG для добора сайтов (dobor_saitov.py) — локальный инстанс, localhost:8888
+use_default_settings: true
+
+server:
+  secret_key: "metallopoisk-local-searxng-key"
+  limiter: false          # локальный одиночный клиент, лимитер не нужен
+  image_proxy: false
+
+search:
+  safe_search: 0
+  formats:
+    - html
+    - json                # dobor_saitov.py ходит с format=json
+
+engines:
+  - name: yandex
+    disabled: false
+  - name: duckduckgo
+    disabled: false
+  - name: google
+    disabled: false
+  - name: bing
+    disabled: true        # на кириллице шумит

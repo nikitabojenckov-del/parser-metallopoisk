@@ -1,0 +1,52 @@
+{
+ "city": "Пермь",
+ "region": "Пермский край",
+ "started": "2026-12-04T16:09:13",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 921
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 51
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2299
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 642
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 41
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 88
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T17:16:47",
+ "facts": {
+  "воронка": "Готово: voronka_пермь.csv (94 строк)",
+  "мастер": "Мастер-база: 4103 строк (после resklad)",
+  "добор": "добрано сайтов: 29 из 33",
+  "resklad": "применено → voronka_пермь.csv",
+  "коммит1": " 1 file changed, 74 insertions(+), 43 deletions(-)",
+  "разведка": "Поставщиков к разведке: 52",
+  "llm": "позиций добавлено: 22",
+  "витрина": "позиций: 172106 (клонов отсечено 61718, вне номенклатуры 55004) | ключей: 49881 | поставщиков: 112",
+  "коммит2": " 3 files changed, 1 insertion(+), 8783 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_пермь_20261204_1609.log"
+}

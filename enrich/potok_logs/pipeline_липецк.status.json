@@ -1,0 +1,46 @@
+{
+ "city": "Липецк",
+ "region": "Липецкая область",
+ "started": "2026-12-05T05:47:10",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 734
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 67
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 2214
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 85
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 131
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-05T06:41:15",
+ "facts": {
+  "воронка": "Готово: voronka_липецк.csv (79 строк)",
+  "мастер": "Мастер-база: 4317 строк (после resklad)",
+  "добор": "добрано сайтов: 23 из 25",
+  "resklad": "применено → voronka_липецк.csv",
+  "коммит1": " 2 files changed, 64 insertions(+), 39 deletions(-)",
+  "разведка": "Поставщиков к разведке: 49",
+  "витрина": "позиций: 194338 (клонов отсечено 78109, вне номенклатуры 65067) | ключей: 52576 | поставщиков: 132",
+  "коммит2": " 2 files changed, 96 insertions(+), 96 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_липецк_20261205_0547.log"
+}

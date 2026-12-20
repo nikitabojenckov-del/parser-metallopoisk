@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""
+Разбор скачанных прайсов (pdf/xls/xlsx) в позиции для CRM.
+
+Универсальный извлекатель: берёт строки, где есть наименование + цена-число (≥1000 —
+цена за тонну/штуку проката). Наименование = текст до цены; марка/размер/ед. вытягиваем
+регэкспами из наименования. Тонкая настройка под конкретных поставщиков — поверх (пока
+общий проход).
+
+Читает baza/prices/<ИНН>/* по манифесту baza/prices_manifest.csv.
+Выход: baza/prices_items.csv  (ИНН;Поставщик;Файл;rawName;Марка;Размер;Цена;Ед).
+
+Запуск (где лежат файлы — локально или в облаке):
+  py -3 parse_prices.py                 # все из манифеста
+  py -3 parse_prices.py --inn 5402057207
+"""
+import re, csv, io, sys, argparse
+from pathlib import Path
+
+try:
+    import voronka as V
+    BAZA = V.BAZA_DIR
+except Exception:
+    BAZA = Path(__file__).resolve().parent / "baza"
+OUT_CSV = BAZA / "prices_items.csv"
+PRICES = BAZA / "prices"
+MANIFEST = BAZA / "prices_manifest.csv"
+
+# цена: 73990 | 47 547,50 | 1 860,1 — число ≥4 цифр (с пробел-разделителями тысяч)
+PRICE_RE = re.compile(r"(?<!\d)(\d{1,3}(?:[   ]\d{3})+(?:[.,]\d{1,2})?|\d{4,7}(?:[.,]\d{1,2})?)(?!\d)")
+MARK_RE = re.compile(r"\b(А\d{1,3}С?|A1|A3|В500С|Ст\.?\s?[0-9]+[а-я]*|"
+                     r"3сп|09Г2С|10ХСНД|17Г1С|40Х|30ХГСА|"
+                     r"AISI\s?\d{3}|08Х18Н10Т?|12Х18Н10Т|35ГС|25Г2С)\b", re.I)
+GOST_TAIL = re.compile(r"(ГОСТ|ТУ|DIN|EN)\s*[\d.\-]*$", re.I)  # «…ГОСТ 3262» — не цена
+YEARISH = re.compile(r"^(19|20)\d\d$")
+SIZE_RE = re.compile(r"\b(\d+[.,]?\d*\s?[xх]\s?\d+[.,]?\d*(?:\s?[xх]\s?\d+[.,]?\d*)?|"
+                     r"[dD⌀Ø]?\s?\d+[.,]?\d*\s?мм|\d+[.,]?\d*\s?м\b)", re.I)
+UNIT_RE = re.compile(r"\b(тонн\w*|т\b|шт\b|метр\w*|пог\.?\s?м|м\.?п\.?|кг\b|лист\b)", re.I)
+NOISE = re.compile(r"^\s*(итого|наименование|марка|цена|прайс|склад|раздел|"
+                   r"поставка|отгрузка|тел[:.]|адрес|контакт|www|http|₽|руб)", re.I)
+
+
+def to_price(s):
+    s = s.replace(" ", "").replace(" ", "").replace(",", ".")
+    try:
+        v = float(s)
+        return v if 1000 <= v <= 5_000_000 else None
+    except ValueError:
+        return None
+
+
+def guess_unit(text):
+    m = UNIT_RE.search(text)
+    if not m:
+        return "тонна"
+    u = m.group(1).lower()
+    if u.startswith(("тонн", "т")):
+        return "тонна"
+    if u.startswith(("метр", "пог", "м.")) or u in ("м",):
+        return "метр"
+    if u.startswith("шт"):
+        return "шт"
+    if u.startswith("кг"):
+        return "кг"
+    if u.startswith("лист"):
+        return "лист"
+    return "тонна"
+
+
+def emit(rows, inn, supplier, fname, raw, price, unit_hint=""):
+    raw = re.sub(r"\s+", " ", raw).strip(" |;·-")
+    if len(raw) < 3 or NOISE.match(raw):
+        return
+    mark = (MARK_RE.search(raw) or [None])[0] if MARK_RE.search(raw) else ""
+    size = (SIZE_RE.search(raw) or [None])[0] if SIZE_RE.search(raw) else ""
+    unit = unit_hint or guess_unit(raw)
+    rows.append({"ИНН": inn, "Поставщик": supplier, "Файл": fname, "rawName": raw[:120],
+                 "Марка": (mark or "").strip(), "Размер": (size or "").strip(),
+                 "Цена": f"{price:.2f}", "Ед": unit})
+
+
+def parse_pdf(path, inn, supplier, rows):
+    import pdfplumber
+    section_unit = ""
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            for line in (page.extract_text() or "").split("\n"):
+                low = line.lower()
+                if "цена/тонн" in low or "цена за т" in low or "руб./т" in low or "р/т" in low:
+                    section_unit = "тонна"
+                m = PRICE_RE.search(line)
+                if not m:
+                    continue
+                raw_num = m.group(1).replace(" ", "").replace(" ", "")
+                if YEARISH.match(raw_num):          # 2026 — дата, не цена
+                    continue
+                price = to_price(m.group(1))
+                if price is None:
+                    continue
+                name = line[:m.start()].strip()
+                if not name or GOST_TAIL.search(name):   # «оцинкованные ГОСТ 3262» → номер ГОСТ
+                    continue
+                emit(rows, inn, supplier, path.name, name, price, section_unit)
+
+
+def _iter_xls_rows(path):
+    head = open(path, "rb").read(8)
+    if head[:4] == b"\xd0\xcf\x11\xe0":         # OLE = старый .xls
+        import xlrd
+        wb = xlrd.open_workbook(path)
+        for sh in wb.sheets():
+            for i in range(sh.nrows):
+                yield [sh.cell_value(i, j) for j in range(sh.ncols)]
+    else:                                        # xlsx
+        import openpyxl
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        for ws in wb.worksheets:
+            for row in ws.iter_rows(values_only=True):
+                yield list(row)
+
+
+def parse_spreadsheet(path, inn, supplier, rows):
+    for cells in _iter_xls_rows(path):
+        texts, prices = [], []
+        for c in cells:
+            if c is None:
+                continue
+            if isinstance(c, (int, float)) and 1000 <= float(c) <= 5_000_000:
+                prices.append(float(c))
+            else:
+                s = str(c).strip()
+                if not s:
+                    continue
+                p = to_price(s)
+                if p is not None and PRICE_RE.fullmatch(s.replace(" ", "").replace(" ", "")):
+                    prices.append(p)
+                else:
+                    texts.append(s)
+        if not prices or not texts:
+            continue
+        name = " ".join(texts[:4])
+        emit(rows, inn, supplier, path.name, name, prices[0])
+
+
+def _unit_norm(u):
+    u = (u or "").strip().lower()
+    if u.startswith("т"):
+        return "тонна"
+    if u.startswith("шт"):
+        return "шт"
+    if u.startswith(("м", "пог")):
+        return "метр"
+    if u.startswith("кг"):
+        return "кг"
+    return "тонна"
+
+
+def emit_row(rows, inn, supplier, fname, raw, price, mark="", size="", unit="тонна"):
+    raw = re.sub(r"\s+", " ", raw).strip(" |;·-")
+    if len(raw) < 2 or NOISE.match(raw):
+        return
+    if not mark:
+        m = MARK_RE.search(raw)
+        mark = m.group(1) if m else ""
+    rows.append({"ИНН": inn, "Поставщик": supplier, "Файл": fname, "rawName": raw[:120],
+                 "Марка": mark.strip(), "Размер": size.strip(), "Цена": f"{price:.2f}", "Ед": unit})
+
+
+def parse_mc_ru(path, inn, supplier, rows):
+    """Металлсервис: две таблицы в ряд (лево 0-3, право 5-8), разворот диаметров пачкой."""
+    import xlrd
+    for sh in xlrd.open_workbook(path).sheets():
+        left_sec = right_sec = ""
+        for i in range(sh.nrows):
+            c = [str(sh.cell_value(i, j)).strip() for j in range(sh.ncols)]
+            blocks = [(c[0:4], "L"), (c[5:9] if len(c) >= 9 else [], "R")]
+            for block, side in blocks:
+                if len(block) < 4:
+                    continue
+                name, size, unit, price_s = block[0], block[1], block[2], block[3]
+                # заголовок секции блока: заполнен только name
+                if name and not any(block[1:]):
+                    if side == "L":
+                        left_sec = name
+                    else:
+                        right_sec = name
+                    continue
+                if name.lower() in ("марка", "наименование", "цена", "ед.изм"):
+                    continue
+                price = to_price(price_s)
+                if price is None or not name:
+                    continue
+                sec = left_sec if side == "L" else right_sec
+                # диаметр/размер пачкой: «14 ; 18; 20» → три позиции
+                variants = [v.strip() for v in re.split(r"[;,]", size) if v.strip()] or [""]
+                for v in variants:
+                    raw = " ".join(x for x in (sec, name, v) if x)
+                    emit_row(rows, inn, supplier, path.name, raw, price,
+                             size=v or size, unit=_unit_norm(unit))
+
+
+def parse_file(path, inn, supplier, rows):
+    ext = path.suffix.lower()
+    try:
+        if path.name.startswith("price_piter"):     # Металлсервис — точечный разбор
+            parse_mc_ru(path, inn, supplier, rows)
+        elif ext == ".pdf":
+            parse_pdf(path, inn, supplier, rows)
+        elif ext in (".xls", ".xlsx"):
+            parse_spreadsheet(path, inn, supplier, rows)
+    except Exception as e:
+        print(f"  ! {path.name}: {str(e)[:60]}", file=sys.stderr)
+
+
+def load_manifest():
+    if MANIFEST.exists():
+        return list(csv.DictReader(io.open(MANIFEST, encoding="utf-8-sig"), delimiter=";"))
+    return []
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--inn", nargs="*", default=[])
+    args = ap.parse_args()
+
+    man = {(r.get("ИНН") or "").strip(): r for r in load_manifest()}
+    rows = []
+    inns = args.inn or [d.name for d in PRICES.iterdir() if d.is_dir()] if PRICES.exists() else []
+    for inn in inns:
+        folder = PRICES / inn
+        if not folder.is_dir():
+            continue
+        supplier = (man.get(inn, {}).get("Поставщик") or inn)
+        before = len(rows)
+        for f in sorted(folder.iterdir()):
+            if f.suffix.lower() in (".pdf", ".xls", ".xlsx"):
+                parse_file(f, inn, supplier, rows)
+        print(f"{inn} {supplier[:34]:36} позиций: {len(rows)-before}")
+
+    cols = ["ИНН", "Поставщик", "Файл", "rawName", "Марка", "Размер", "Цена", "Ед"]
+    with io.open(OUT_CSV, "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols, delimiter=";")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"\nВсего позиций: {len(rows)}  →  {OUT_CSV}")
+
+
+if __name__ == "__main__":
+    main()

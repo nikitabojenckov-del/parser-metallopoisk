@@ -1,0 +1,52 @@
+{
+ "city": "Хабаровск",
+ "region": "Хабаровский край",
+ "started": "2026-12-11T09:29:08",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 838
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 10
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1852
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 1
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 167
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 154
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-11T10:19:45",
+ "facts": {
+  "воронка": "Готово: voronka_хабаровск.csv (76 строк)",
+  "мастер": "Мастер-база: 4379 строк (после resklad)",
+  "добор": "добрано сайтов: 27 из 31",
+  "resklad": "применено → voronka_хабаровск.csv",
+  "коммит1": " 1 file changed, 68 insertions(+), 42 deletions(-)",
+  "разведка": "Поставщиков к разведке: 41",
+  "llm": "",
+  "витрина": "позиций: 229374 (клонов отсечено 106461, вне номенклатуры 97042) | ключей: 58226 | поставщиков: 135",
+  "коммит2": " 1 file changed, 1 insertion(+), 1 deletion(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_хабаровск_20261211_0929.log"
+}

@@ -1,0 +1,46 @@
+{
+ "city": "Самара",
+ "region": "Самарская область",
+ "started": "2026-12-04T03:28:49",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 1138
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 74
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 1971
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 33
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 79
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T04:23:57",
+ "facts": {
+  "воронка": "Готово: voronka_самара.csv (86 строк)",
+  "мастер": "Мастер-база: 3583 строк (после resklad)",
+  "добор": "добрано сайтов: 13 из 25",
+  "resklad": "применено → voronka_самара.csv",
+  "коммит1": " 1 file changed, 3584 insertions(+), 3559 deletions(-)",
+  "разведка": "Поставщиков к разведке: 47",
+  "витрина": "позиций: 139190 (клонов отсечено 50509, вне номенклатуры 31918) | ключей: 38736 | поставщиков: 72",
+  "коммит2": " 3 files changed, 4059 insertions(+), 4059 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_самара_20261204_0328.log"
+}

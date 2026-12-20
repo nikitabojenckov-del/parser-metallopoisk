@@ -1,0 +1,52 @@
+{
+ "city": "Уфа",
+ "region": "Республика Башкортостан",
+ "started": "2026-12-04T07:29:14",
+ "steps": [
+  {
+   "name": "voronka",
+   "ok": true,
+   "sec": 7330
+  },
+  {
+   "name": "resklad",
+   "ok": true,
+   "sec": 321
+  },
+  {
+   "name": "price_discovery",
+   "ok": true,
+   "sec": 5428
+  },
+  {
+   "name": "llm_batch",
+   "ok": true,
+   "sec": 3638
+  },
+  {
+   "name": "build_prices_export",
+   "ok": true,
+   "sec": 41
+  },
+  {
+   "name": "export_pricebase_web",
+   "ok": true,
+   "sec": 91
+  }
+ ],
+ "errors": [],
+ "ok": true,
+ "finished": "2026-12-04T12:10:18",
+ "facts": {
+  "воронка": "Готово: voronka_уфа.csv (1577 строк)",
+  "мастер": "Мастер-база: 4024 строк (после resklad)",
+  "добор": "добрано сайтов: 188 из 300; авто-чистка общих доменов: -4",
+  "resklad": "применено → voronka_уфа.csv",
+  "коммит1": " 2 files changed, 441 insertions(+), 48 deletions(-)",
+  "разведка": "Поставщиков к разведке: 127",
+  "llm": "позиций добавлено: 16020",
+  "витрина": "позиций: 156310 (клонов отсечено 56350, вне номенклатуры 51753) | ключей: 46131 | поставщиков: 97",
+  "коммит2": " 3 files changed, 5561 insertions(+), 837 deletions(-)"
+ },
+ "log": "C:\\Users\\Я\\Yandex.Disk\\ProjectsCloud\\parser-metallopoisk\\enrich\\potok_logs\\pipeline_уфа_20261204_0729.log"
+}

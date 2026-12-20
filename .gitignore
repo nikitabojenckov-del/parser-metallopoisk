@@ -1,0 +1,23 @@
+﻿# Виртуальное окружение
+.venv/
+__pycache__/
+*.pyc
+
+# Скачанные данные (гигабайты)
+enrich/baza/prices/
+enrich/baza/_not_prices/
+enrich/baza/archive/
+egrul/
+
+# Большие CSV файлы
+enrich/baza/prices_export.csv
+enrich/baza/prices_quarantine.csv
+enrich/baza/prices_manifest.csv
+enrich/baza/prices_items.csv
+enrich/baza/prices_items_llm.csv
+
+# Временные файлы
+check_*.py
+test_*.py
+debug.py
+*.log
